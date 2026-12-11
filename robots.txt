@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zbvlxmao-coder.github.io/daily-best-pick/sitemap.xml
