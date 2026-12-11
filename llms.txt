@@ -1,9 +1,9 @@
 # 데일리 베스트 픽
 
-> 2026년 12월 11일 (금) 13:39 기준, 쿠팡 골드박스와 카테고리 베스트에서 모은 상품 206개를 가격·로켓배송·순위로 비교해 정리한 사이트입니다. 매일 오전 8시·오후 6시(한국시간) 자동 갱신됩니다.
+> 2026년 12월 11일 (금) 13:41 기준, 쿠팡 골드박스와 카테고리 베스트에서 모은 상품 206개를 가격·로켓배송·순위로 비교해 정리한 사이트입니다. 매일 오전 8시·오후 6시(한국시간) 자동 갱신됩니다.
 
 ## 핵심 정보
-- 갱신: 매일 08:00, 18:00 KST (마지막 갱신 2026년 12월 11일 13:39)
+- 갱신: 매일 08:00, 18:00 KST (마지막 갱신 2026년 12월 11일 13:41)
 - 오늘의 비교 대상: 특가 8개, 가격 6,990원~25,270원, 로켓배송 8개
 - 카테고리 페이지: 6개 · 지난 비교 글: 1편
 - 사이트맵: https://zbvlxmao-coder.github.io/daily-best-pick/sitemap.xml
@@ -20,7 +20,7 @@
 - [골드박스 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/goldbox/) — 상품 26개, 최저 8,200원. 쿠팡이 매일 아침 고르는 오늘의 특가
 - [생활용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/living/) — 상품 38개, 최저 2,900원. 휴지·세제·욕실용품 등 매일 쓰는 필수템
 - [가전디지털 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/digital/) — 상품 35개, 최저 3,690원. 가전·노트북·모바일 액세서리 인기 상품
-- [로켓프레시 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/) — 상품 39개, 최저 990원. 신선식품·간편식 로켓프레시 인기 상품
+- [로켓프레시 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/) — 상품 39개, 최저 1,080원. 신선식품·간편식 로켓프레시 인기 상품
 - [주방용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/kitchen/) — 상품 32개, 최저 3,570원. 조리도구·보관용기·식기 베스트
 - [뷰티 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/beauty/) — 상품 36개, 최저 3,020원. 스킨케어·메이크업 인기 상품
 
