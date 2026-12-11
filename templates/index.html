@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{CANONICAL}}">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="데일리 베스트 픽">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{CANONICAL}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111827'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle'%3E%F0%9F%9B%92%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://ads-partners.coupang.com" crossorigin>
+<link rel="preconnect" href="https://static.coupangcdn.com" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v={{ASSET_VER}}">
+<script type="application/ld+json">{{JSON_LD}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+{{BANNER}}
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="./">
+      <span class="logo-mark" aria-hidden="true">🛒</span>
+      <span class="logo-text">데일리 베스트 픽<small>매일 아침·저녁 쿠팡 특가</small></span>
+    </a>
+    <p class="head-meta"><span class="dot" aria-hidden="true"></span>{{SOURCE_LABEL}} · {{UPDATED}}</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero">
+    <p class="hero-kicker">오늘의 쿠팡 특가</p>
+    <h1>지금 사면 좋은 <em>최저가</em>만 모았습니다</h1>
+    <p class="hero-sub">생활용품 · 가전디지털 · 식품 · 주방용품 · 헬스 건강식품, 그리고 골드박스 오늘의 특가까지. 매일 오전 8시와 오후 6시에 자동으로 새로 고칩니다.</p>
+    <div class="stats">{{STATS}}</div>
+  </section>
+
+  <section class="controls" aria-label="상품 찾기">
+    <div class="search">
+      <label class="sr-only" for="q">상품명 검색</label>
+      <input id="q" type="search" placeholder="상품명으로 검색 (예: 화장지, 이어폰)" autocomplete="off" enterkeyhint="search">
+    </div>
+    <div class="control-row">
+      <label class="switch">
+        <input type="checkbox" id="rocketOnly">
+        <span>🚀 로켓배송만</span>
+      </label>
+      <label class="sort">
+        <span class="sr-only">정렬 기준</span>
+        <select id="sort">
+          <option value="rank">추천순</option>
+          <option value="price-asc">낮은 가격순</option>
+          <option value="price-desc">높은 가격순</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="카테고리">
+        {{TABS}}
+  </nav>
+
+  <p class="result-count" id="resultCount" hidden></p>
+  <p class="empty" id="empty" hidden>조건에 맞는 상품이 없어요. 검색어를 바꾸거나 필터를 풀어 보세요.</p>
+
+  <div class="cats">
+{{SECTIONS}}
+  </div>
+  {{ERROR_NOTE}}
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-note">표시된 가격은 수집 시점 기준이며, 쿠팡에서 실제 결제 가격·재고·배송 조건과 다를 수 있습니다. 구매 전 쿠팡 상품 페이지에서 꼭 확인하세요.</p>
+    <p class="foot-note">이 사이트의 모든 상품 링크는 쿠팡 파트너스 추적 링크이며, 이를 통해 구매가 이루어지면 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향을 주지 않습니다.</p>
+    <p class="copyright">© {{YEAR}} 데일리 베스트 픽 · 자동 갱신 사이트</p>
+  </div>
+</footer>
+
+<div class="disclosure" role="note">
+  <div class="wrap">{{DISCLOSURE}}</div>
+</div>
+
+<script src="assets/app.js?v={{ASSET_VER}}" defer></script>
+</body>
+</html>

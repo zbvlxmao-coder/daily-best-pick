@@ -1,0 +1,44 @@
+{
+  "note": "미리보기(샘플)용 예시 데이터입니다. 실제 상품·가격이 아니며 API 키를 연결하면 실데이터로 대체됩니다.",
+  "updated": "2026-12-11",
+  "categories": {
+    "goldbox": [
+      {"productId": "sample-g1", "productName": "3겹 천연펄프 롤화장지 30m × 30롤", "productPrice": 13900, "originalPrice": 21900, "isRocket": true, "isFreeShipping": true, "rank": 1},
+      {"productId": "sample-g2", "productName": "무선 핸디 청소기 경량형 (필터 2개 포함)", "productPrice": 39900, "originalPrice": 69900, "isRocket": true, "isFreeShipping": true, "rank": 2},
+      {"productId": "sample-g3", "productName": "국산 아카시아 벌꿀 1kg", "productPrice": 15900, "originalPrice": 25900, "isRocket": true, "isFreeShipping": false, "rank": 3},
+      {"productId": "sample-g4", "productName": "스테인리스 후라이팬 28cm 인덕션 겸용", "productPrice": 18900, "originalPrice": 34900, "isRocket": true, "isFreeShipping": true, "rank": 4},
+      {"productId": "sample-g5", "productName": "데일리 요가매트 8mm 논슬립", "productPrice": 12900, "originalPrice": 24900, "isRocket": false, "isFreeShipping": true, "rank": 5},
+      {"productId": "sample-g6", "productName": "캡슐 커피 머신 (캡슐 20개 포함)", "productPrice": 49900, "originalPrice": 89000, "isRocket": true, "isFreeShipping": true, "rank": 6}
+    ],
+    "1014": [
+      {"productId": "sample-141", "productName": "고농축 액체세제 3L 리필 3개", "productPrice": 14900, "originalPrice": 23700, "isRocket": true, "isFreeShipping": true, "rank": 1},
+      {"productId": "sample-142", "productName": "주방세제 1.2L 4개 묶음", "productPrice": 9900, "originalPrice": 15600, "isRocket": true, "isFreeShipping": true, "rank": 2},
+      {"productId": "sample-143", "productName": "극세사 청소포 100매 대용량", "productPrice": 7900, "isRocket": true, "isFreeShipping": false, "rank": 3},
+      {"productId": "sample-144", "productName": "욕실 실리콘 물때 방지 스크래퍼 2개", "productPrice": 5900, "isRocket": false, "isFreeShipping": false, "rank": 4}
+    ],
+    "1016": [
+      {"productId": "sample-161", "productName": "무선 블루투스 이어폰 노이즈캔슬링", "productPrice": 39900, "originalPrice": 89900, "isRocket": true, "isFreeShipping": true, "rank": 1},
+      {"productId": "sample-162", "productName": "65W GaN 멀티 충전기 3포트", "productPrice": 21900, "originalPrice": 39900, "isRocket": true, "isFreeShipping": true, "rank": 2},
+      {"productId": "sample-163", "productName": "스마트워치 밴드 3종 세트", "productPrice": 8900, "originalPrice": 17900, "isRocket": true, "isFreeShipping": false, "rank": 3},
+      {"productId": "sample-164", "productName": "보조배터리 20000mAh 고속충전", "productPrice": 25900, "originalPrice": 45900, "isRocket": true, "isFreeShipping": true, "rank": 4}
+    ],
+    "1012": [
+      {"productId": "sample-121", "productName": "국산 생수 500ml × 40병", "productPrice": 12900, "originalPrice": 16900, "isRocket": true, "isFreeShipping": true, "rank": 1},
+      {"productId": "sample-122", "productName": "원두 커피 1kg (홀빈)", "productPrice": 18900, "originalPrice": 27900, "isRocket": true, "isFreeShipping": false, "rank": 2},
+      {"productId": "sample-123", "productName": "닭가슴살 스테이크 100g × 10팩", "productPrice": 17900, "originalPrice": 29900, "isRocket": true, "isFreeShipping": true, "rank": 3},
+      {"productId": "sample-124", "productName": "견과류 하루한줌 30봉", "productPrice": 13900, "originalPrice": 19900, "isRocket": true, "isFreeShipping": false, "rank": 4}
+    ],
+    "1013": [
+      {"productId": "sample-131", "productName": "유리 밀폐용기 10종 세트", "productPrice": 24900, "originalPrice": 39900, "isRocket": true, "isFreeShipping": true, "rank": 1},
+      {"productId": "sample-132", "productName": "전기 무선 포트 1.7L", "productPrice": 21900, "originalPrice": 31900, "isRocket": true, "isFreeShipping": true, "rank": 2},
+      {"productId": "sample-133", "productName": "실리콘 주걱 조리도구 6종", "productPrice": 11900, "originalPrice": 19900, "isRocket": false, "isFreeShipping": false, "rank": 3},
+      {"productId": "sample-134", "productName": "스테인리스 식기 건조대 2단", "productPrice": 27900, "originalPrice": 39900, "isRocket": true, "isFreeShipping": false, "rank": 4}
+    ],
+    "1024": [
+      {"productId": "sample-241", "productName": "폼롤러 60cm 고밀도 EVA", "productPrice": 15900, "originalPrice": 26900, "isRocket": true, "isFreeShipping": false, "rank": 1},
+      {"productId": "sample-242", "productName": "요가 밴드 세트 5단계", "productPrice": 9900, "originalPrice": 15900, "isRocket": true, "isFreeShipping": false, "rank": 2},
+      {"productId": "sample-243", "productName": "웨이트 덤벨 2kg × 2개", "productPrice": 18900, "originalPrice": 25900, "isRocket": true, "isFreeShipping": true, "rank": 3},
+      {"productId": "sample-244", "productName": "프로틴 파우더 2kg (초콜릿)", "productPrice": 39900, "originalPrice": 59000, "isRocket": true, "isFreeShipping": true, "rank": 4}
+    ]
+  }
+}
