@@ -6,6 +6,7 @@
 <title>{{TITLE}}</title>
 <meta name="description" content="{{DESC}}">
 <link rel="canonical" href="{{CANONICAL}}">
+{{VERIFICATION_META}}
 <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta property="og:type" content="website">
@@ -32,6 +33,10 @@
       <span class="logo-mark" aria-hidden="true">🛒</span>
       <span class="logo-text">데일리 베스트 픽<small>매일 아침·저녁 쿠팡 특가</small></span>
     </a>
+    <nav class="head-nav" aria-label="사이트 메뉴">
+      <a href="./">오늘의 특가</a>
+      <a href="posts/">특가 비교 글</a>
+    </nav>
     <p class="head-meta"><span class="dot" aria-hidden="true"></span>{{SOURCE_LABEL}} · {{UPDATED}}</p>
   </div>
 </header>
@@ -43,6 +48,8 @@
     <p class="hero-sub">생활 · 가전 · 식품 · 주방 등 카테고리 베스트와 골드박스 오늘의 특가를 매일 오전 8시와 오후 6시에 자동으로 새로 고칩니다.</p>
     <div class="stats">{{STATS}}</div>
   </section>
+
+{{REPORT_CARD}}
 
   <section class="controls" aria-label="상품 찾기">
     <div class="search">

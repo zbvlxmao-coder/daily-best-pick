@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{CANONICAL}}">
+{{VERIFICATION_META}}
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="데일리 베스트 픽">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{CANONICAL}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111827'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle'%3E%F0%9F%9B%92%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="{{ASSET_CSS}}">
+<script type="application/ld+json">{{JSON_LD}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="{{HOME_URL}}">
+      <span class="logo-mark" aria-hidden="true">🛒</span>
+      <span class="logo-text">데일리 베스트 픽<small>매일 아침·저녁 쿠팡 특가</small></span>
+    </a>
+    <nav class="head-nav" aria-label="사이트 메뉴">
+      <a href="{{HOME_URL}}">오늘의 특가</a>
+      <a href="{{POSTS_URL}}">특가 비교 글</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap post">
+  <nav class="breadcrumb" aria-label="현재 위치">
+    <a href="{{HOME_URL}}">홈</a>
+    <span aria-hidden="true">›</span>
+    <span>특가 비교 글</span>
+  </nav>
+
+  <header class="post-head">
+    <p class="hero-kicker">특가 비교 아카이브</p>
+    <h1>오늘의 특가 비교 글 모음</h1>
+    <p class="post-meta">전체 {{COUNT}}편 · 최근 글 {{LATEST}}</p>
+    <p class="post-lede">쿠팡 골드박스와 카테고리 베스트에서 고른 특가를 날짜별로 비교한 글입니다. 매일 아침·저녁 새 글이 쌓이고, 지난 날짜의 글도 그대로 남아 있어 언제든 다시 볼 수 있습니다.</p>
+  </header>
+
+  <ul class="archive-list">
+{{LIST}}
+  </ul>
+
+  <footer class="post-foot">
+    <a class="cta post-cta" href="{{HOME_URL}}">오늘의 특가 전체 목록 보기</a>
+  </footer>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-note">표시된 가격은 수집 시점 기준이며, 쿠팡에서 실제 결제 가격·재고·배송 조건과 다를 수 있습니다. 구매 전 쿠팡 상품 페이지에서 꼭 확인하세요.</p>
+    <p class="foot-note">이 사이트의 모든 상품 링크는 쿠팡 파트너스 추적 링크이며, 이를 통해 구매가 이루어지면 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향을 주지 않습니다.</p>
+    <p class="copyright">© {{YEAR}} 데일리 베스트 픽 · 매일 아침·저녁 자동 갱신</p>
+  </div>
+</footer>
+
+<div class="disclosure" role="note">
+  <div class="wrap">{{DISCLOSURE}}</div>
+</div>
+</body>
+</html>

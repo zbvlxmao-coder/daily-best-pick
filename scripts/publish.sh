@@ -10,6 +10,19 @@ REPO_URL="$(git remote get-url origin 2>/dev/null || echo https://github.com/zbv
 
 python3 scripts/fetch_and_build.py --out site "$@"
 
+# 날짜별 비교 글 원본은 gh-pages가 아니라 main에 남긴다.
+# (site/는 매번 새로 만들어지므로, 아카이브 원본이 main에 있어야 다음 빌드에서도 지난 글이 유지된다.)
+if [ -n "$(git status --porcelain -- data/posts 2>/dev/null)" ]; then
+  git add data/posts
+  git -c user.name="daily-best-pick" -c user.email="zbvlxmao-coder@users.noreply.github.com" \
+    commit -q -m "archive: 특가 비교 글 $(TZ=Asia/Seoul date '+%Y-%m-%d') 갱신"
+  if git push -q origin HEAD:main; then
+    echo "비교 글 원본을 main에 남겼습니다."
+  else
+    echo "경고: 비교 글 원본을 main에 올리지 못했습니다(로컬에는 남아 있고 사이트 배포는 계속합니다)."
+  fi
+fi
+
 cd site
 if [ ! -d .git ]; then
   git init -q -b gh-pages

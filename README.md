@@ -11,12 +11,17 @@
 
 ```
 scripts/fetch_and_build.py   API 수집(HMAC-SHA256) + 정적 HTML/JSON 빌드
+scripts/daily_post.py        날짜별 '오늘의 특가 비교' 글 생성(픽 선정·비교표·아카이브)
 scripts/publish.sh           빌드 후 gh-pages 브랜치로 배포(자동 갱신용)
 scripts/make_og.py           공유 미리보기 이미지(assets/og.png) 생성
-templates/index.html         페이지 템플릿(플레이스홀더 치환)
+templates/index.html         메인 페이지 템플릿(플레이스홀더 치환)
+templates/post.html          날짜별 비교 글 템플릿(Article/ItemList 구조화 데이터)
+templates/archive.html       비교 글 아카이브(/posts/) 템플릿
 assets/style.css, app.js     반응형 스타일 · 탭/검색/정렬 스크립트
 data/sample_products.json    API 키가 없을 때 쓰는 미리보기 데이터
-tests/test_build.py          서명·수집·빌드 단위 테스트(모의 API 서버)
+data/posts/YYYY-MM-DD.json   날짜별 비교 글 원본(누적 보관 — 메인 페이지 아카이브의 원천)
+data/site_config.example.json 검색엔진 소유 확인 값 설정 예시
+tests/test_build.py          서명·수집·빌드·비교 글 단위 테스트(모의 API 서버)
 ci/deploy.yml                GitHub Actions 워크플로(매일 08:00·18:00 KST)
 site/                        빌드 산출물 + gh-pages 작업 트리 (커밋하지 않음)
 ```
@@ -44,11 +49,47 @@ COUPANG_ACCESS_KEY="$COUPANG_ACCESS_KEY" COUPANG_SECRET_KEY="$COUPANG_SECRET_KEY
    - `GET /v2/providers/affiliate_open_api/apis/openapi/v1/products/goldbox`
    - `GET /v2/providers/affiliate_open_api/apis/openapi/v1/products/bestcategories/{카테고리ID}`
 2. 수집 결과로 `site/index.html` · `site/data/products.json`을 만듭니다.
-3. 키가 없으면 `data/sample_products.json`으로 **미리보기 화면**을 만들고 상단에
+3. 같은 데이터에서 **오늘의 특가 비교 글**을 만들어 누적합니다.
+   - `/posts/YYYY-MM-DD/` : 골드박스 상위 3개 + 카테고리별 베스트 1개씩, 최대 8개를
+     가격·로켓배송·카테고리·가성비 체크포인트로 비교한 글(비교표 + 상품 카드 + 구매 체크리스트).
+     `<title>`·`meta description`·Open Graph·JSON-LD(Article + ItemList + BreadcrumbList) 포함.
+   - `/posts/` : 날짜별 글 아카이브. 메인 페이지 상단 "오늘의 특가 비교 리포트" 카드와
+     헤더의 "특가 비교 글" 링크로 들어갈 수 있습니다.
+   - `sitemap.xml`에 메인·`/posts/`·누적된 모든 `/posts/YYYY-MM-DD/` URL이 자동으로 들어갑니다.
+   - 날짜별 원본은 `data/posts/YYYY-MM-DD.json`에 저장됩니다. 같은 날 다시 빌드하면 그 날짜 글을
+     최신 가격으로 덮어쓰고, 지난 날짜 글은 그대로 다시 그려 아카이브에 남깁니다.
+   - 미리보기(샘플) 모드에서는 글을 만들되 `data/posts/`에 저장하지 않습니다(실데이터 아카이브 오염 방지).
+4. 키가 없으면 `data/sample_products.json`으로 **미리보기 화면**을 만들고 상단에
    "지금은 미리보기(샘플) 화면입니다" 배너를 띄웁니다.
 
 실행 1회당 API 호출은 **6회**(골드박스 1 + 카테고리 5), 카테고리 사이 1.2초 대기입니다.
 호출 한도가 계정마다 다르니 카테고리를 늘릴 때는 실행 횟수와 함께 조정하세요.
+
+비교 글만 다시 만들거나 특정 날짜로 만들 때:
+
+```bash
+python3 scripts/fetch_and_build.py --out site --date 2026-12-11   # 날짜 지정(기본 오늘 KST)
+python3 scripts/fetch_and_build.py --out site --no-posts           # 비교 글 없이 메인만
+python3 scripts/fetch_and_build.py --out site --posts-dir data/posts
+```
+
+`scripts/publish.sh`는 빌드 뒤 `data/posts/`가 바뀌었으면 그 원본을 `main`에도 커밋합니다
+(gh-pages는 매번 새로 만들어지므로, 아카이브 원본은 main에 남겨야 다음 빌드에서도 유지됩니다).
+main 푸시가 거부되어도(예: 다른 작업과 충돌) 로컬 원본은 남고 사이트 배포는 계속 진행됩니다.
+
+## 검색엔진 등록 준비
+
+Google Search Console·네이버 서치어드바이저에서 발급하는 소유 확인 값을 환경변수나 설정 파일로 넣으면
+모든 페이지 `<head>`에 메타 태그가 자동으로 들어갑니다(값이 없으면 태그도 없음).
+
+```bash
+GOOGLE_SITE_VERIFICATION="발급값" NAVER_SITE_VERIFICATION="발급값" scripts/publish.sh
+# 또는 data/site_config.json 파일에 {"google_site_verification": "...", "naver_site_verification": "..."}
+```
+
+- 예시: `data/site_config.example.json`
+- `sitemap.xml` 주소: `https://zbvlxmao-coder.github.io/daily-best-pick/sitemap.xml`
+- `robots.txt`가 sitemap을 가리킵니다.
 
 ## 카테고리
 
@@ -92,3 +133,6 @@ COUPANG_ACCESS_KEY="$COUPANG_ACCESS_KEY" COUPANG_SECRET_KEY="$COUPANG_SECRET_KEY
 python3 -m unittest discover -s tests -v
 python3 -m http.server 8000 --directory site   # 결과 미리 보기
 ```
+
+테스트는 서명·수집·중복 제거·비교 글 픽 선정·비교표/JSON-LD·아카이브 누적·sitemap·
+검색엔진 메타 태그까지 확인합니다(외부 네트워크 없이 모의 API 서버로 실행).

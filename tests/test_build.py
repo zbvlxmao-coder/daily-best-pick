@@ -15,6 +15,7 @@ from tempfile import TemporaryDirectory
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
+import daily_post as dp  # noqa: E402
 import fetch_and_build as fb  # noqa: E402
 
 ACCESS_KEY = "test-access"
@@ -218,6 +219,155 @@ class TestBuild(unittest.TestCase):
         self.assertIn("로켓배송", html)
         self.assertNotIn("미리보기(샘플)", html)
 
+
+class TestPicks(unittest.TestCase):
+    def setUp(self):
+        products, slots = fb.merge_duplicate_slots(fb.sample_doc(), fb.sample_slots())
+        self.products, self.slots = products, slots
+
+    def test_selects_five_to_eight_with_goldbox_and_categories(self):
+        picks = dp.select_picks(self.products, self.slots)
+        self.assertGreaterEqual(len(picks), dp.MIN_PICKS)
+        self.assertLessEqual(len(picks), dp.MAX_PICKS)
+        ids = [p["id"] for p in picks]
+        self.assertEqual(len(ids), len(set(ids)), "같은 상품을 두 번 넣으면 안 된다")
+        self.assertTrue(any(p["is_goldbox"] for p in picks), "골드박스 상품이 먼저 들어가야 한다")
+        self.assertGreaterEqual(len({p["category_name"] for p in picks}), 3, "카테고리가 한쪽으로 몰리면 안 된다")
+
+    def test_few_products_returns_all_available(self):
+        only_two = self.products[:2]
+        picks = dp.select_picks(only_two, self.slots)
+        self.assertEqual(len(picks), 2)
+
+    def test_reason_and_checks_use_only_known_facts(self):
+        pick = dp.enrich_pick(self.products[0])
+        self.assertTrue(pick["reason"])
+        self.assertTrue(pick["checks"])
+        self.assertLessEqual(len(pick["checks"]), 3)
+        for word in ("최저가", "판매량", "후기"):
+            self.assertNotIn(word, pick["reason"] + "".join(pick["checks"]))
+
+
+class TestPostPage(unittest.TestCase):
+    def setUp(self):
+        products, slots = fb.merge_duplicate_slots(fb.sample_doc(), fb.sample_slots())
+        self.products, self.slots = products, slots
+        self.doc = fb.build_doc(products, slots, "api")
+        self.picks = dp.select_picks(self.products, self.slots)
+
+    def _build(self, tmp, dates=("2026-12-11",), verification=""):
+        posts = []
+        for date in dates:
+            post = dp.make_post(
+                date, self.picks, self.doc["site_url"], "api",
+                generated_at=f"{date}T08:00:00+09:00", total_products=len(self.products),
+            )
+            posts.append(post)
+        posts.sort(key=lambda post: post["date"], reverse=True)
+        self.doc["report"] = dp.report_summary(posts[0], len(posts))
+        out = fb.write_site(self.doc, Path(tmp) / "site", posts=posts, verification=verification)
+        return out, posts
+
+    def test_post_page_has_seo_structured_data_and_partners_links(self):
+        with TemporaryDirectory() as tmp:
+            out, posts = self._build(tmp)
+            html = (out / "posts" / "2026-12-11" / "index.html").read_text(encoding="utf-8")
+
+            self.assertIn("<title>12월 11일 쿠팡 특가 비교", html)
+            self.assertIn('name="description" content="2026년 12월 11일', html)
+            self.assertIn('<link rel="canonical" href="https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-11/">', html)
+            self.assertIn('property="og:type" content="article"', html)
+            self.assertIn('property="og:image"', html)
+            self.assertIn('"@type": "Article"', html)
+            self.assertIn('"@type": "ItemList"', html)
+            self.assertIn(fb.DISCLOSURE, html)
+            self.assertIn("한눈에 보는 오늘의 특가 비교표", html)
+            self.assertIn("구매 전 3분 체크리스트", html)
+            self.assertNotIn("{{", html)
+            self.assertNotIn("미리보기(샘플)", html)
+
+            # 비교표 행 수 = 픽 개수, 파트너스 링크가 모두 실려야 한다
+            self.assertEqual(html.count('<th scope="row">'), len(self.picks))
+            for pick in self.picks:
+                self.assertIn(pick["name"], html)
+
+    def test_description_does_not_repeat_goldbox(self):
+        post = dp.make_post("2026-12-11", self.picks, self.doc["site_url"], "api")
+        self.assertNotIn("골드박스와 골드박스", post["description"])
+        self.assertIn("골드박스", post["description"])
+
+    def test_archive_and_sitemap_include_every_date(self):
+        with TemporaryDirectory() as tmp:
+            out, posts = self._build(tmp, dates=("2026-12-11", "2026-12-10"))
+            archive = (out / "posts" / "index.html").read_text(encoding="utf-8")
+            sitemap = (out / "sitemap.xml").read_text(encoding="utf-8")
+            index = (out / "index.html").read_text(encoding="utf-8")
+
+            self.assertTrue((out / "posts" / "2026-12-10" / "index.html").exists())
+            self.assertIn("2026-12-11", archive)
+            self.assertIn("2026-12-10", archive)
+            self.assertIn("전체 2편", archive)
+            self.assertEqual(sitemap.count("/posts/2026-12-1"), 2)  # 11일·10일 글 URL 각 1회
+            self.assertIn("<lastmod>2026-12-10</lastmod>", sitemap)
+            self.assertIn("https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-10/", sitemap)
+            self.assertIn("https://zbvlxmao-coder.github.io/daily-best-pick/posts/", sitemap)
+
+            # 메인 상단 카드 → 오늘 글, 아카이브 링크
+            self.assertIn("오늘의 특가 비교 리포트", index)
+            self.assertIn('href="posts/2026-12-11/"', index)
+            self.assertIn("지난 비교 글 전체 보기 (2편)", index)
+            self.assertIn('href="posts/"', index)
+
+    def test_verification_meta_is_injected_only_when_set(self):
+        with TemporaryDirectory() as tmp:
+            out, _ = self._build(tmp, verification=dp.verification_meta("google-test-1", "naver-test-2"))
+            for path in ("index.html", "posts/index.html", "posts/2026-12-11/index.html"):
+                html = (out / path).read_text(encoding="utf-8")
+                self.assertIn('<meta name="google-site-verification" content="google-test-1">', html)
+                self.assertIn('<meta name="naver-site-verification" content="naver-test-2">', html)
+
+        with TemporaryDirectory() as tmp:
+            out, _ = self._build(tmp)
+            html = (out / "index.html").read_text(encoding="utf-8")
+            self.assertNotIn("google-site-verification", html)
+            self.assertNotIn("naver-site-verification", html)
+
+
+class TestPostAccumulation(unittest.TestCase):
+    def test_older_posts_survive_a_later_build(self):
+        products, slots = fb.merge_duplicate_slots(fb.sample_doc(), fb.sample_slots())
+        doc = fb.build_doc(products, slots, "api")
+        picks = dp.select_picks(products, slots)
+        with TemporaryDirectory() as tmp:
+            posts_dir = Path(tmp) / "src"
+            first = dp.make_post("2026-12-10", picks, doc["site_url"], "api",
+                                 generated_at="2026-12-10T08:00:00+09:00")
+            dp.save_post(first, posts_dir)
+            second = dp.make_post("2026-12-11", picks, doc["site_url"], "api",
+                                  generated_at="2026-12-11T08:00:00+09:00")
+            dp.save_post(second, posts_dir)
+
+            posts = dp.load_posts(posts_dir)
+            out = fb.write_site(doc, Path(tmp) / "site", posts=posts)
+            self.assertTrue((out / "posts" / "2026-12-10" / "index.html").exists())
+            self.assertTrue((out / "posts" / "2026-12-11" / "index.html").exists())
+            self.assertEqual([p["date"] for p in posts], ["2026-12-11", "2026-12-10"])
+
+
+class TestCli(unittest.TestCase):
+    def test_sample_cli_builds_posts_but_does_not_save_them(self):
+        with TemporaryDirectory() as tmp:
+            out = Path(tmp) / "site"
+            posts_dir = Path(tmp) / "posts"
+            code = fb.main([
+                "--out", str(out), "--force-sample", "--date", "2026-12-11",
+                "--posts-dir", str(posts_dir),
+            ])
+            self.assertEqual(code, 0)
+            self.assertTrue((out / "posts" / "2026-12-11" / "index.html").exists())
+            self.assertTrue((out / "posts" / "index.html").exists())
+            self.assertFalse(list(posts_dir.glob("*.json")), "샘플 데이터는 아카이브에 저장하지 않는다")
+            self.assertIn("posts/2026-12-11/", (out / "index.html").read_text(encoding="utf-8"))
 
 if __name__ == "__main__":
     unittest.main()

@@ -35,6 +35,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import daily_post
+
 ROOT = Path(__file__).resolve().parents[1]
 KST = timezone(timedelta(hours=9))
 
@@ -636,7 +638,32 @@ def render_sections(groups: list[tuple[dict, list[dict]]]) -> str:
     return "\n".join(blocks)
 
 
-def render_page(doc: dict) -> str:
+def render_report_card(report: dict | None) -> str:
+    """메인 상단 '오늘의 특가 비교 리포트' 카드."""
+    if not report:
+        return ""
+    items = "".join(
+        f'<li><span>{esc(item["name"])}</span><em>{esc(item["price"])}</em></li>'
+        for item in report.get("items") or []
+    )
+    archive = (
+        f'<a class="report-archive" href="posts/">지난 비교 글 전체 보기 ({report["total_posts"]}편)</a>'
+        if report.get("total_posts", 0) > 1
+        else '<a class="report-archive" href="posts/">비교 글 아카이브</a>'
+    )
+    return f"""  <section class="report-card" aria-labelledby="reportTitle">
+    <p class="report-kicker">📝 오늘의 특가 비교 리포트</p>
+    <h2 id="reportTitle"><a href="{esc(report["url"])}">{esc(report["headline"])}</a></h2>
+    <p class="report-sub">{esc(report["date_label"])} 기준 · 특가 {report["count"]}개를 가격·배송·카테고리로 비교했습니다.</p>
+    <ul class="report-list">{items}</ul>
+    <div class="report-actions">
+      <a class="cta report-cta" href="{esc(report["url"])}">오늘의 비교 글 보기 →</a>
+      {archive}
+    </div>
+  </section>"""
+
+
+def render_page(doc: dict, verification: str = "") -> str:
     template = (ROOT / "templates" / "index.html").read_text(encoding="utf-8")
     groups = [
         (slot, [p for p in doc["products"] if p["category_id"] == slot["id"]])
@@ -701,6 +728,8 @@ def render_page(doc: dict) -> str:
         "{{SITE_URL}}": esc(site_url),
         "{{OG_IMAGE}}": esc(f"{site_url}/assets/og.png"),
         "{{JSON_LD}}": json_ld,
+        "{{VERIFICATION_META}}": verification,
+        "{{REPORT_CARD}}": render_report_card(doc.get("report")),
         "{{BANNER}}": banner,
         "{{STATS}}": stats,
         "{{TABS}}": render_tabs(doc["slots"], counts, total),
@@ -737,11 +766,13 @@ def build_doc(products: list[dict], slots: list[dict], source: str, errors: list
         "asset_ver": now.strftime("%Y%m%d%H%M"),
         "errors": errors or [],
         "products": products,
+        "report": None,
         "disclosure": DISCLOSURE,
     }
 
 
-def write_site(doc: dict, out_dir: Path) -> Path:
+def write_site(doc: dict, out_dir: Path, posts: list[dict] | None = None,
+               verification: str = "") -> Path:
     out_dir = out_dir.resolve()
     assets_dir = out_dir / "assets"
     assets_dir.mkdir(parents=True, exist_ok=True)
@@ -752,7 +783,7 @@ def write_site(doc: dict, out_dir: Path) -> Path:
     if og.exists():
         shutil.copyfile(og, assets_dir / "og.png")
 
-    (out_dir / "index.html").write_text(render_page(doc), encoding="utf-8")
+    (out_dir / "index.html").write_text(render_page(doc, verification), encoding="utf-8")
 
     data_dir = out_dir / "data"
     data_dir.mkdir(exist_ok=True)
@@ -761,20 +792,34 @@ def write_site(doc: dict, out_dir: Path) -> Path:
     )
 
     site_url = doc["site_url"].rstrip("/")
+    post_entries = daily_post.write_posts(
+        posts or [], out_dir, site_url, verification, DISCLOSURE, doc["asset_ver"]
+    )
     (out_dir / "robots.txt").write_text(
         "User-agent: *\nAllow: /\n\n"
         f"Sitemap: {site_url}/sitemap.xml\n",
         encoding="utf-8",
     )
-    (out_dir / "sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    sitemap = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
         f"  <url><loc>{esc(site_url)}/</loc>"
         f"<lastmod>{doc['generated_at'][:10]}</lastmod>"
-        "<changefreq>hourly</changefreq><priority>1.0</priority></url>\n"
-        "</urlset>\n",
-        encoding="utf-8",
-    )
+        "<changefreq>hourly</changefreq><priority>1.0</priority></url>",
+    ]
+    if post_entries:
+        sitemap.append(
+            f"  <url><loc>{esc(site_url)}/posts/</loc>"
+            f"<lastmod>{post_entries[0][1]}</lastmod>"
+            "<changefreq>daily</changefreq><priority>0.8</priority></url>"
+        )
+        for url, lastmod in post_entries:
+            sitemap.append(
+                f"  <url><loc>{esc(url)}</loc><lastmod>{lastmod}</lastmod>"
+                "<changefreq>weekly</changefreq><priority>0.7</priority></url>"
+            )
+    sitemap.append("</urlset>")
+    (out_dir / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
     (out_dir / ".nojekyll").write_text("", encoding="utf-8")
     return out_dir
 
@@ -792,6 +837,13 @@ def summary_markdown(doc: dict) -> str:
         lines.append("")
         lines.append("**오류**")
         lines.extend(f"- {error}" for error in doc["errors"])
+    report = doc.get("report")
+    if report:
+        lines.append("")
+        lines.append(
+            f"- 오늘의 특가 비교 글: `/posts/{report['date']}/` (특가 {report['count']}개)"
+            f" · 아카이브 {report['total_posts']}편"
+        )
     return "\n".join(lines) + "\n"
 
 
@@ -805,6 +857,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--site-url", default=os.environ.get("SITE_BASE_URL", DEFAULT_SITE_URL))
     parser.add_argument("--summary-file", default="", help="빌드 요약(마크다운)을 남길 경로")
     parser.add_argument("--force-sample", action="store_true", help="키가 있어도 미리보기 데이터로 빌드")
+    parser.add_argument("--date", default="", help="비교 글 기준 날짜(YYYY-MM-DD, 기본 오늘 KST) — 테스트·재발행용")
+    parser.add_argument("--posts-dir", default="data/posts", help="날짜별 비교 글 원본을 쌓을 디렉터리(기본 data/posts)")
+    parser.add_argument("--no-posts", action="store_true", help="날짜별 비교 글을 만들지 않음")
     args = parser.parse_args(argv)
 
     access_key = (os.environ.get("COUPANG_ACCESS_KEY") or "").strip()
@@ -814,6 +869,16 @@ def main(argv: list[str] | None = None) -> int:
     out_dir = Path(args.out)
     if not out_dir.is_absolute():
         out_dir = ROOT / out_dir
+    posts_dir = Path(args.posts_dir)
+    if not posts_dir.is_absolute():
+        posts_dir = ROOT / posts_dir
+    build_date = args.date.strip() or datetime.now(KST).strftime("%Y-%m-%d")
+    try:
+        datetime.strptime(build_date, "%Y-%m-%d")
+    except ValueError:
+        print(f"--date 형식이 잘못되었습니다: {build_date} (YYYY-MM-DD)", file=sys.stderr)
+        return 2
+    verification = daily_post.load_verification(ROOT)
 
     if access_key and secret_key and not args.force_sample:
         print("쿠팡 파트너스 API로 상품을 수집합니다…")
@@ -832,7 +897,29 @@ def main(argv: list[str] | None = None) -> int:
         products, slots = merge_duplicate_slots(sample_doc(), sample_slots())
         doc = build_doc(products, slots, "sample", [], args.site_url, sub_id)
 
-    write_site(doc, out_dir)
+    posts: list[dict] = []
+    today_post: dict | None = None
+    if doc["source"] == "api":
+        # 오늘 글을 못 만들어도 지난 날짜 글은 계속 서비스한다.
+        posts = daily_post.load_posts(posts_dir)
+    if not args.no_posts:
+        picks = daily_post.select_picks(products, slots)
+        if len(picks) >= 3:
+            today_post = daily_post.make_post(
+                build_date, picks, args.site_url, doc["source"],
+                generated_at=doc["generated_at"], total_products=len(products),
+            )
+            if doc["source"] == "api":
+                daily_post.save_post(today_post, posts_dir)
+                posts = daily_post.load_posts(posts_dir)
+            else:
+                posts = [today_post] + [p for p in posts if p["date"] != build_date]
+            doc["report"] = daily_post.report_summary(today_post, len(posts))
+            print(f"오늘의 특가 비교 글: {build_date} · 특가 {len(picks)}개 · 아카이브 {len(posts)}편")
+        else:
+            print(f"상품이 {len(picks)}개뿐이라 오늘의 비교 글은 건너뜁니다.", file=sys.stderr)
+
+    write_site(doc, out_dir, posts=posts, verification=verification)
     summary = summary_markdown(doc)
     print(summary)
     print(f"빌드 완료 → {out_dir}")
