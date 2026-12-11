@@ -524,7 +524,6 @@ def post_json_ld(post: dict, site_url: str, faq: list[tuple[str, str]] | None = 
                 "price": item["price"],
                 "priceCurrency": "KRW",
                 "url": item.get("url") or url,
-                "availability": "https://schema.org/InStock",
             }
         items.append({"@type": "ListItem", "position": index, "item": product})
 
