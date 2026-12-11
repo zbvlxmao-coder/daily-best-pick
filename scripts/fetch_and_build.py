@@ -36,6 +36,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import daily_post
+import seo_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 KST = timezone(timedelta(hours=9))
@@ -623,11 +624,18 @@ def render_sections(groups: list[tuple[dict, list[dict]]]) -> str:
             if len(items) > 24
             else ""
         )
+        cat_link = (
+            f'<a class="cat-more" href="category/{esc(category["slug"])}/">'
+            f'{esc(category["name"])} 특가 전체 보기 →</a>'
+            if category.get("slug")
+            else ""
+        )
         blocks.append(
             f"""    <section class="cat" id="cat-{esc(category["id"])}" data-cat="{esc(category["id"])}">
       <header class="cat-head">
         <h2>{category["emoji"]} {esc(category["name"])} <span class="cat-count">{len(items)}</span></h2>
         <p>{esc(desc)}</p>
+        {cat_link}
       </header>
       <div class="grid{collapsed}">
 {cards}
@@ -663,7 +671,7 @@ def render_report_card(report: dict | None) -> str:
   </section>"""
 
 
-def render_page(doc: dict, verification: str = "") -> str:
+def render_page(doc: dict, verification: str = "", entries: list[dict] | None = None) -> str:
     template = (ROOT / "templates" / "index.html").read_text(encoding="utf-8")
     groups = [
         (slot, [p for p in doc["products"] if p["category_id"] == slot["id"]])
@@ -671,6 +679,7 @@ def render_page(doc: dict, verification: str = "") -> str:
     ]
     counts = {slot["id"]: len(items) for slot, items in groups}
     total = len(doc["products"])
+    entries = entries if entries is not None else seo_pages.category_entries(doc)
 
     if doc["source"] == "sample":
         banner = (
@@ -707,17 +716,10 @@ def render_page(doc: dict, verification: str = "") -> str:
         f'<div class="stat"><span class="stat-num">{doc["updated_time"]}</span><span class="stat-label">마지막 갱신 (KST)</span></div>'
     )
 
-    json_ld = json.dumps(
-        {
-            "@context": "https://schema.org",
-            "@type": "CollectionPage",
-            "name": doc["title"],
-            "description": doc["description"],
-            "url": canonical,
-            "dateModified": doc["generated_at"],
-            "isPartOf": {"@type": "WebSite", "name": doc["title"], "url": canonical},
-        },
-        ensure_ascii=False,
+    json_ld = seo_pages.index_json_ld(doc, canonical, entries)
+    nav = seo_pages.nav_entries(entries, site_url)
+    today_post_url = (
+        f"posts/{doc['report']['date']}/" if doc.get("report") else "posts/"
     )
 
     replacements = {
@@ -729,6 +731,15 @@ def render_page(doc: dict, verification: str = "") -> str:
         "{{OG_IMAGE}}": esc(f"{site_url}/assets/og.png"),
         "{{JSON_LD}}": json_ld,
         "{{VERIFICATION_META}}": verification,
+        "{{LLMS_URL}}": esc(f"{site_url}/llms.txt"),
+        "{{CATEGORY_HUB_URL}}": "category/",
+        "{{SHARE}}": seo_pages.share_button(f"{site_url}/"),
+        "{{ANSWER_Q}}": esc(seo_pages.main_answer_question(doc)),
+        "{{TLDR}}": esc(seo_pages.main_tldr(doc)),
+        "{{ANSWER_ROWS}}": seo_pages.answer_rows(seo_pages.answer_items(doc, limit=5)),
+        "{{FAQ}}": seo_pages.faq_html(seo_pages.main_faq(doc)),
+        "{{CATEGORY_LINKS}}": seo_pages.category_links_html(nav, "", absolute=False),
+        "{{TODAY_POST_URL}}": esc(today_post_url),
         "{{REPORT_CARD}}": render_report_card(doc.get("report")),
         "{{BANNER}}": banner,
         "{{STATS}}": stats,
@@ -777,13 +788,14 @@ def write_site(doc: dict, out_dir: Path, posts: list[dict] | None = None,
     assets_dir = out_dir / "assets"
     assets_dir.mkdir(parents=True, exist_ok=True)
 
-    for name in ("style.css", "app.js"):
+    for name in ("style.css", "app.js", "share.js"):
         shutil.copyfile(ROOT / "assets" / name, assets_dir / name)
     og = ROOT / "assets" / "og.png"
     if og.exists():
         shutil.copyfile(og, assets_dir / "og.png")
 
-    (out_dir / "index.html").write_text(render_page(doc, verification), encoding="utf-8")
+    entries = seo_pages.category_entries(doc)
+    (out_dir / "index.html").write_text(render_page(doc, verification, entries), encoding="utf-8")
 
     data_dir = out_dir / "data"
     data_dir.mkdir(exist_ok=True)
@@ -792,13 +804,17 @@ def write_site(doc: dict, out_dir: Path, posts: list[dict] | None = None,
     )
 
     site_url = doc["site_url"].rstrip("/")
+    report = doc.get("report") or {}
+    today_post_url = f"{site_url}/posts/{report['date']}/" if report.get("date") else ""
+    nav = seo_pages.nav_entries(entries, site_url)
     post_entries = daily_post.write_posts(
-        posts or [], out_dir, site_url, verification, DISCLOSURE, doc["asset_ver"]
+        posts or [], out_dir, site_url, verification, DISCLOSURE, doc["asset_ver"], nav
     )
-    (out_dir / "robots.txt").write_text(
-        "User-agent: *\nAllow: /\n\n"
-        f"Sitemap: {site_url}/sitemap.xml\n",
-        encoding="utf-8",
+    category_entries = seo_pages.write_categories(
+        entries, doc, out_dir, site_url, verification, DISCLOSURE, doc["asset_ver"], today_post_url
+    )
+    seo_pages.write_geo_files(
+        doc, entries, posts or [], out_dir, site_url, today_post_url
     )
     sitemap = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -807,6 +823,12 @@ def write_site(doc: dict, out_dir: Path, posts: list[dict] | None = None,
         f"<lastmod>{doc['generated_at'][:10]}</lastmod>"
         "<changefreq>hourly</changefreq><priority>1.0</priority></url>",
     ]
+    for url, lastmod in category_entries:
+        is_hub = url.rstrip("/").endswith("/category")
+        sitemap.append(
+            f"  <url><loc>{esc(url)}</loc><lastmod>{lastmod}</lastmod>"
+            f"<changefreq>daily</changefreq><priority>{'0.8' if is_hub else '0.75'}</priority></url>"
+        )
     if post_entries:
         sitemap.append(
             f"  <url><loc>{esc(site_url)}/posts/</loc>"

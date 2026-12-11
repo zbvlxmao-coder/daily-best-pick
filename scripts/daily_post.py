@@ -483,7 +483,28 @@ def _post_nav(posts: list[dict], post: dict, site_url: str) -> tuple[str, str]:
     return prev_html, next_html
 
 
-def post_json_ld(post: dict, site_url: str) -> str:
+def post_tldr(post: dict) -> str:
+    """글 상단 AEO 요약 — 2~3문장, 응답에 있는 값만."""
+    picks = post.get("picks") or []
+    stats = post.get("stats") or {}
+    label = short_date(post["date"])
+    prices = [item["price"] for item in picks if item.get("price")]
+    rocket = len([item for item in picks if item.get("is_rocket")])
+    parts = [f"{label} 기준 쿠팡 골드박스와 카테고리 베스트에서 특가 {len(picks)}개를 골랐습니다."]
+    if prices:
+        low, high = min(prices), max(prices)
+        parts.append(f"가격은 {won(low)}~{won(high)}, 로켓배송은 {rocket}개입니다.")
+    cheapest = min(picks, key=lambda p: p.get("price") or 10**12) if picks else None
+    if cheapest and cheapest.get("price"):
+        parts.append(f"가장 저렴한 상품은 ‘{cheapest.get('name')}’ {won(cheapest['price'])}입니다.")
+    return " ".join(parts)
+
+
+def post_answer_question(post: dict) -> str:
+    return f"{short_date(post['date'])} 쿠팡 특가, 무엇을 사면 좋을까요?"
+
+
+def post_json_ld(post: dict, site_url: str, faq: list[tuple[str, str]] | None = None) -> str:
     url = post_url(site_url, post["date"])
     og_image = f"{site_url.rstrip('/')}/assets/og.png"
     items = []
@@ -495,12 +516,15 @@ def post_json_ld(post: dict, site_url: str) -> str:
         }
         if item.get("image"):
             product["image"] = item["image"]
+        if item.get("category_name"):
+            product["category"] = item["category_name"]
         if item.get("price"):
             product["offers"] = {
                 "@type": "Offer",
                 "price": item["price"],
                 "priceCurrency": "KRW",
                 "url": item.get("url") or url,
+                "availability": "https://schema.org/InStock",
             }
         items.append({"@type": "ListItem", "position": index, "item": product})
 
@@ -515,6 +539,7 @@ def post_json_ld(post: dict, site_url: str) -> str:
             "mainEntityOfPage": {"@type": "WebPage", "@id": url},
             "author": {"@type": "Organization", "name": "데일리 베스트 픽"},
             "publisher": {"@type": "Organization", "name": "데일리 베스트 픽"},
+            "isPartOf": {"@type": "WebSite", "name": "데일리 베스트 픽", "url": f"{site_url.rstrip('/')}/"},
             "image": og_image,
         },
         {
@@ -533,6 +558,20 @@ def post_json_ld(post: dict, site_url: str) -> str:
             ],
         },
     ]
+    if faq:
+        graph.append(
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": question,
+                        "acceptedAnswer": {"@type": "Answer", "text": answer},
+                    }
+                    for question, answer in faq
+                ],
+            }
+        )
     return json_ld({"@context": "https://schema.org", "@graph": graph})
 
 
@@ -543,13 +582,19 @@ def render_post(
     verification: str = "",
     disclosure: str = "",
     asset_ver: str = "",
+    categories: list[dict] | None = None,
 ) -> str:
+    import seo_pages as sp  # seo_pages가 이 모듈을 쓰므로 지연 import
+
     template = (ROOT / "templates" / "post.html").read_text(encoding="utf-8")
     site_root = site_url.rstrip("/")
     canonical = post_url(site_root, post["date"])
     picks = post.get("picks") or []
     total_products = post.get("total_products") or 0
     prev_html, next_html = _post_nav(posts, post, site_root)
+    faq = sp.post_faq(post)
+    category_hub = f"{site_root}/category/"
+    llms_url = f"{site_root}/llms.txt"
 
     replacements = {
         "{{TITLE}}": esc(post.get("title")),
@@ -559,10 +604,18 @@ def render_post(
         "{{OG_IMAGE}}": esc(f"{site_root}/assets/og.png"),
         "{{PUBLISHED}}": esc(post.get("generated_at", "")),
         "{{MODIFIED}}": esc(post.get("generated_at", "")),
-        "{{JSON_LD}}": post_json_ld(post, site_root),
+        "{{JSON_LD}}": post_json_ld(post, site_root, faq),
         "{{ASSET_CSS}}": esc(f"{site_root}/assets/style.css?v={asset_ver}"),
+        "{{ASSET_JS}}": esc(f"{site_root}/assets/share.js?v={asset_ver}"),
         "{{HOME_URL}}": esc(f"{site_root}/"),
         "{{POSTS_URL}}": esc(f"{site_root}/posts/"),
+        "{{CATEGORY_HUB_URL}}": esc(category_hub),
+        "{{LLMS_URL}}": esc(llms_url),
+        "{{SHARE}}": sp.share_button(canonical),
+        "{{ANSWER_Q}}": esc(post_answer_question(post)),
+        "{{TLDR}}": esc(post_tldr(post)),
+        "{{FAQ}}": sp.faq_html(faq),
+        "{{CATEGORY_LINKS}}": sp.category_links_html(categories or [], ""),
         "{{DATE_LABEL}}": esc(post.get("date_label")),
         "{{DATE}}": esc(post.get("date")),
         "{{KICKER}}": esc(f"오늘의 특가 비교 · {short_date(post['date'])}"),
@@ -593,7 +646,10 @@ def render_archive(
     verification: str = "",
     disclosure: str = "",
     asset_ver: str = "",
+    categories: list[dict] | None = None,
 ) -> str:
+    import seo_pages as sp
+
     template = (ROOT / "templates" / "archive.html").read_text(encoding="utf-8")
     site_root = site_url.rstrip("/")
     canonical = f"{site_root}/posts/"
@@ -663,8 +719,13 @@ def render_archive(
         "{{OG_IMAGE}}": esc(f"{site_root}/assets/og.png"),
         "{{JSON_LD}}": json_ld_block,
         "{{ASSET_CSS}}": esc(f"{site_root}/assets/style.css?v={asset_ver}"),
+        "{{ASSET_JS}}": esc(f"{site_root}/assets/share.js?v={asset_ver}"),
         "{{HOME_URL}}": esc(f"{site_root}/"),
         "{{POSTS_URL}}": esc(canonical),
+        "{{CATEGORY_HUB_URL}}": esc(f"{site_root}/category/"),
+        "{{LLMS_URL}}": esc(f"{site_root}/llms.txt"),
+        "{{SHARE}}": sp.share_button(canonical),
+        "{{CATEGORY_LINKS}}": sp.category_links_html(categories or [], ""),
         "{{COUNT}}": str(len(posts)),
         "{{LIST}}": list_html,
         "{{LATEST}}": esc(posts[0].get("date_label") if posts else ""),
@@ -684,6 +745,7 @@ def write_posts(
     verification: str = "",
     disclosure: str = "",
     asset_ver: str = "",
+    categories: list[dict] | None = None,
 ) -> list[tuple[str, str]]:
     """모든 날짜 글 + 아카이브를 site/posts/ 아래에 쓰고, sitemap용 (URL, 날짜) 목록을 돌려준다."""
     out_dir = Path(out_dir)
@@ -693,10 +755,10 @@ def write_posts(
     for post in posts:
         page_dir = posts_dir / post["date"]
         page_dir.mkdir(parents=True, exist_ok=True)
-        page = render_post(post, posts, site_url, verification, disclosure, asset_ver)
+        page = render_post(post, posts, site_url, verification, disclosure, asset_ver, categories)
         (page_dir / "index.html").write_text(page, encoding="utf-8")
 
-    archive = render_archive(posts, site_url, verification, disclosure, asset_ver)
+    archive = render_archive(posts, site_url, verification, disclosure, asset_ver, categories)
     (posts_dir / "index.html").write_text(archive, encoding="utf-8")
 
     return [(post_url(site_url, post["date"]), post["date"]) for post in posts]

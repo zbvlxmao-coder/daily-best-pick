@@ -6,6 +6,7 @@
 <title>{{TITLE}}</title>
 <meta name="description" content="{{DESC}}">
 <link rel="canonical" href="{{CANONICAL}}">
+<link rel="alternate" type="text/plain" href="{{LLMS_URL}}" title="llms.txt — AI용 사이트 요약">
 {{VERIFICATION_META}}
 <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -15,11 +16,19 @@
 <meta property="og:description" content="{{DESC}}">
 <meta property="og:url" content="{{CANONICAL}}">
 <meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:alt" content="{{H1}}">
 <meta property="og:locale" content="ko_KR">
 <meta property="article:published_time" content="{{PUBLISHED}}">
 <meta property="article:modified_time" content="{{MODIFIED}}">
+<meta property="article:section" content="쿠팡 특가">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITLE}}">
+<meta name="twitter:description" content="{{DESC}}">
+<meta name="twitter:image" content="{{OG_IMAGE}}">
+<meta name="twitter:image:alt" content="{{H1}}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111827'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle'%3E%F0%9F%9B%92%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://ads-partners.coupang.com" crossorigin>
+<link rel="preconnect" href="https://static.coupangcdn.com" crossorigin>
 <link rel="stylesheet" href="{{ASSET_CSS}}">
 <script type="application/ld+json">{{JSON_LD}}</script>
 </head>
@@ -34,6 +43,7 @@
     </a>
     <nav class="head-nav" aria-label="사이트 메뉴">
       <a href="{{HOME_URL}}">오늘의 특가</a>
+      <a href="{{CATEGORY_HUB_URL}}">카테고리</a>
       <a href="{{POSTS_URL}}">특가 비교 글</a>
     </nav>
   </div>
@@ -56,8 +66,18 @@
         <time datetime="{{DATE}}">{{DATE_LABEL}}</time> 갱신 · 특가 {{COUNT}}개 · {{SOURCE_LABEL}} · 마지막 갱신 {{UPDATED}} (KST)
       </p>
       <p class="post-lede">{{LEDE}}</p>
+      <p class="post-actions">{{SHARE}}</p>
       <div class="stats">{{STATS}}</div>
     </header>
+
+    <section class="answer-box" aria-labelledby="answer-title">
+      <h2 id="answer-title">{{ANSWER_Q}}</h2>
+      <p class="answer-tldr">{{TLDR}}</p>
+      <p class="answer-links">
+        <a href="#cmp-title">한눈에 보는 비교표로 바로 가기 ↓</a>
+        <a href="{{CATEGORY_HUB_URL}}">카테고리별 특가 보기 →</a>
+      </p>
+    </section>
 
     <section class="post-section" aria-labelledby="cmp-title">
       <h2 id="cmp-title">한눈에 보는 오늘의 특가 비교표</h2>
@@ -91,6 +111,14 @@
       </div>
     </section>
 
+    <nav class="post-section" aria-labelledby="cat-link-title">
+      <h2 id="cat-link-title">카테고리별 특가 더 보기</h2>
+      <p class="post-sub">오늘 소개한 상품과 같은 카테고리의 전체 목록은 아래 페이지에서 볼 수 있습니다.</p>
+      <ul class="cat-links">
+{{CATEGORY_LINKS}}
+      </ul>
+    </nav>
+
     <section class="post-section box" aria-labelledby="check-title">
       <h2 id="check-title">구매 전 3분 체크리스트</h2>
       <ul class="checklist">
@@ -99,6 +127,12 @@
         <li><strong>쿠폰·카드 할인 확인</strong> — 상품 페이지의 즉시할인 쿠폰과 보유 카드 혜택을 함께 보면 표시 가격보다 낮아질 수 있습니다.</li>
         <li><strong>교환·반품 조건 확인</strong> — 식품·개봉 상품은 반품이 제한될 수 있으니 구매 전에 안내를 읽어 두세요.</li>
       </ul>
+    </section>
+
+    <section class="post-section box faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">자주 묻는 질문 (할인·배송·골드박스)</h2>
+      <p class="post-sub">오늘의 특가를 고르기 전에 가장 많이 확인하는 내용만 모았습니다.</p>
+{{FAQ}}
     </section>
 
     <section class="post-section box" aria-labelledby="criteria-title">
@@ -126,6 +160,7 @@
   <div class="wrap">
     <p class="foot-note">표시된 가격은 수집 시점 기준이며, 쿠팡에서 실제 결제 가격·재고·배송 조건과 다를 수 있습니다. 구매 전 쿠팡 상품 페이지에서 꼭 확인하세요.</p>
     <p class="foot-note">이 글의 모든 상품 링크는 쿠팡 파트너스 추적 링크이며, 이를 통해 구매가 이루어지면 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향을 주지 않습니다.</p>
+    <p class="foot-links"><a href="{{LLMS_URL}}">AI용 사이트 요약(llms.txt)</a></p>
     <p class="copyright">© {{YEAR}} 데일리 베스트 픽 · 매일 아침·저녁 자동 갱신</p>
   </div>
 </footer>
@@ -133,5 +168,7 @@
 <div class="disclosure" role="note">
   <div class="wrap">{{DISCLOSURE}}</div>
 </div>
+
+<script src="{{ASSET_JS}}" defer></script>
 </body>
 </html>

@@ -6,6 +6,7 @@
 <title>{{TITLE}}</title>
 <meta name="description" content="{{DESC}}">
 <link rel="canonical" href="{{CANONICAL}}">
+<link rel="alternate" type="text/plain" href="{{LLMS_URL}}" title="llms.txt — AI용 사이트 요약">
 {{VERIFICATION_META}}
 <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -15,8 +16,13 @@
 <meta property="og:description" content="{{DESC}}">
 <meta property="og:url" content="{{CANONICAL}}">
 <meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:alt" content="데일리 베스트 픽 — 매일 아침·저녁 쿠팡 특가 모음">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITLE}}">
+<meta name="twitter:description" content="{{DESC}}">
+<meta name="twitter:image" content="{{OG_IMAGE}}">
+<meta name="twitter:image:alt" content="데일리 베스트 픽 — 매일 아침·저녁 쿠팡 특가 모음">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111827'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle'%3E%F0%9F%9B%92%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://ads-partners.coupang.com" crossorigin>
 <link rel="preconnect" href="https://static.coupangcdn.com" crossorigin>
@@ -35,6 +41,7 @@
     </a>
     <nav class="head-nav" aria-label="사이트 메뉴">
       <a href="./">오늘의 특가</a>
+      <a href="{{CATEGORY_HUB_URL}}">카테고리</a>
       <a href="posts/">특가 비교 글</a>
     </nav>
     <p class="head-meta"><span class="dot" aria-hidden="true"></span>{{SOURCE_LABEL}} · {{UPDATED}}</p>
@@ -46,10 +53,44 @@
     <p class="hero-kicker">오늘의 쿠팡 특가</p>
     <h1>지금 사면 좋은 <em>최저가</em>만 모았습니다</h1>
     <p class="hero-sub">생활 · 가전 · 식품 · 주방 등 카테고리 베스트와 골드박스 오늘의 특가를 매일 오전 8시와 오후 6시에 자동으로 새로 고칩니다.</p>
+    <p class="post-actions">{{SHARE}}</p>
     <div class="stats">{{STATS}}</div>
   </section>
 
+  <section class="answer-box" aria-labelledby="answer-title">
+    <h2 id="answer-title">{{ANSWER_Q}}</h2>
+    <p class="answer-tldr">{{TLDR}}</p>
+    <div class="cmp-wrap">
+      <table class="cmp mini-cmp">
+        <caption class="sr-only">오늘의 특가 대표 상품 가격·배송 요약</caption>
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">상품명</th>
+            <th scope="col">가격</th>
+            <th scope="col">배송</th>
+            <th scope="col">카테고리</th>
+          </tr>
+        </thead>
+        <tbody>
+{{ANSWER_ROWS}}
+        </tbody>
+      </table>
+    </div>
+    <p class="answer-links">
+      <a href="{{TODAY_POST_URL}}">오늘의 특가 비교 글 보기 →</a>
+      <a href="{{CATEGORY_HUB_URL}}">카테고리별로 모아보기 →</a>
+    </p>
+  </section>
+
 {{REPORT_CARD}}
+
+  <nav class="cat-hub" aria-labelledby="cat-hub-title">
+    <h2 id="cat-hub-title">카테고리별 특가 모아보기</h2>
+    <ul class="cat-links">
+{{CATEGORY_LINKS}}
+    </ul>
+  </nav>
 
   <section class="controls" aria-label="상품 찾기">
     <div class="search">
@@ -83,12 +124,19 @@
 {{SECTIONS}}
   </div>
   {{ERROR_NOTE}}
+
+  <section class="post-section box faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">자주 묻는 질문 (할인·배송·골드박스)</h2>
+    <p class="post-sub">오늘의 특가를 고르기 전에 가장 많이 확인하는 내용만 모았습니다.</p>
+{{FAQ}}
+  </section>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
     <p class="foot-note">표시된 가격은 수집 시점 기준이며, 쿠팡에서 실제 결제 가격·재고·배송 조건과 다를 수 있습니다. 구매 전 쿠팡 상품 페이지에서 꼭 확인하세요.</p>
     <p class="foot-note">이 사이트의 모든 상품 링크는 쿠팡 파트너스 추적 링크이며, 이를 통해 구매가 이루어지면 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향을 주지 않습니다.</p>
+    <p class="foot-links"><a href="{{LLMS_URL}}">AI용 사이트 요약(llms.txt)</a></p>
     <p class="copyright">© {{YEAR}} 데일리 베스트 픽 · 자동 갱신 사이트</p>
   </div>
 </footer>
@@ -98,5 +146,6 @@
 </div>
 
 <script src="assets/app.js?v={{ASSET_VER}}" defer></script>
+<script src="assets/share.js?v={{ASSET_VER}}" defer></script>
 </body>
 </html>

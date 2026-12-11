@@ -11,17 +11,21 @@
 
 ```
 scripts/fetch_and_build.py   API 수집(HMAC-SHA256) + 정적 HTML/JSON 빌드
-scripts/daily_post.py        날짜별 '오늘의 특가 비교' 글 생성(픽 선정·비교표·아카이브)
+scripts/daily_post.py        날짜별 '오늘의 특가 비교' 글 생성(픽 선정·비교표·아카이브·FAQ)
+scripts/seo_pages.py         카테고리 랜딩 페이지(/category/) + AEO 요약·FAQ + llms.txt/robots.txt
 scripts/publish.sh           빌드 후 gh-pages 브랜치로 배포(자동 갱신용)
 scripts/make_og.py           공유 미리보기 이미지(assets/og.png) 생성
 templates/index.html         메인 페이지 템플릿(플레이스홀더 치환)
-templates/post.html          날짜별 비교 글 템플릿(Article/ItemList 구조화 데이터)
+templates/post.html          날짜별 비교 글 템플릿(Article/ItemList/FAQPage 구조화 데이터)
 templates/archive.html       비교 글 아카이브(/posts/) 템플릿
+templates/category.html      카테고리 랜딩 페이지(/category/<slug>/) 템플릿
+templates/category_index.html 카테고리 허브(/category/) 템플릿
 assets/style.css, app.js     반응형 스타일 · 탭/검색/정렬 스크립트
+assets/share.js              '링크 복사(공유)' 버튼 스크립트(모든 페이지)
 data/sample_products.json    API 키가 없을 때 쓰는 미리보기 데이터
 data/posts/YYYY-MM-DD.json   날짜별 비교 글 원본(누적 보관 — 메인 페이지 아카이브의 원천)
 data/site_config.example.json 검색엔진 소유 확인 값 설정 예시
-tests/test_build.py          서명·수집·빌드·비교 글 단위 테스트(모의 API 서버)
+tests/test_build.py          서명·수집·빌드·비교 글·SEO/AEO/GEO 단위 테스트(모의 API 서버)
 ci/deploy.yml                GitHub Actions 워크플로(매일 08:00·18:00 KST)
 site/                        빌드 산출물 + gh-pages 작업 트리 (커밋하지 않음)
 ```
@@ -55,7 +59,7 @@ COUPANG_ACCESS_KEY="$COUPANG_ACCESS_KEY" COUPANG_SECRET_KEY="$COUPANG_SECRET_KEY
      `<title>`·`meta description`·Open Graph·JSON-LD(Article + ItemList + BreadcrumbList) 포함.
    - `/posts/` : 날짜별 글 아카이브. 메인 페이지 상단 "오늘의 특가 비교 리포트" 카드와
      헤더의 "특가 비교 글" 링크로 들어갈 수 있습니다.
-   - `sitemap.xml`에 메인·`/posts/`·누적된 모든 `/posts/YYYY-MM-DD/` URL이 자동으로 들어갑니다.
+   - `sitemap.xml`에 메인·`/posts/`·누적된 모든 `/posts/YYYY-MM-DD/`·`/category/`·모든 `/category/<slug>/` URL이 자동으로 들어갑니다.
    - 날짜별 원본은 `data/posts/YYYY-MM-DD.json`에 저장됩니다. 같은 날 다시 빌드하면 그 날짜 글을
      최신 가격으로 덮어쓰고, 지난 날짜 글은 그대로 다시 그려 아카이브에 남깁니다.
    - 미리보기(샘플) 모드에서는 글을 만들되 `data/posts/`에 저장하지 않습니다(실데이터 아카이브 오염 방지).
@@ -76,6 +80,46 @@ python3 scripts/fetch_and_build.py --out site --posts-dir data/posts
 `scripts/publish.sh`는 빌드 뒤 `data/posts/`가 바뀌었으면 그 원본을 `main`에도 커밋합니다
 (gh-pages는 매번 새로 만들어지므로, 아카이브 원본은 main에 남겨야 다음 빌드에서도 유지됩니다).
 main 푸시가 거부되어도(예: 다른 작업과 충돌) 로컬 원본은 남고 사이트 배포는 계속 진행됩니다.
+
+## 검색·AI 노출 (SEO · AEO · GEO)
+
+빌드할 때마다 아래 페이지와 파일이 자동으로 만들어져 `gh-pages`에 함께 올라갑니다.
+
+### 카테고리 랜딩 페이지 (SEO)
+
+- `/category/` : 카테고리 허브. 각 카테고리 상품 수·최저가·1위 상품으로 연결됩니다.
+- `/category/<slug>/` : 카테고리별 상시 페이지. 슬러그는 한 번 정하면 바꾸지 않습니다
+  (`goldbox`, `living`, `digital`, `food`, `kitchen`, `beauty`, `health`, `baby`, `pet` 등).
+- 제목은 검색 의도에 맞춰 `오늘의 쿠팡 생활용품 특가 추천 TOP 36 — 2026년 12월 11일 (금) 갱신` 형태이고,
+  메타 설명에는 갱신일·상품 수·1위 상품·가격 범위가 들어갑니다.
+- 각 페이지에 `CollectionPage` + `ItemList`(상품별 `Offer`) + `BreadcrumbList` + `FAQPage` JSON-LD,
+  Open Graph/Twitter Card, `링크 복사` 버튼이 들어가고, 메인·비교 글·아카이브에서 링크됩니다.
+- `sitemap.xml`에 `/category/`와 모든 카테고리 페이지가 자동 포함됩니다.
+
+### 답변엔진 최적화 (AEO)
+
+- 메인·카테고리·비교 글 상단에 **질문형 헤딩**(예: "오늘 쿠팡 생활용품 특가는 무엇이 좋을까요?")과
+  **핵심 요약(TL;DR 2~3문장)**, 상위 5개 **핵심 비교표**를 둡니다.
+- 실제 구매자가 묻는 질문(가장 싼 상품, 골드박스 갱신 시각, 무료배송 기준, 가격 차이, 파트너스 고지)으로
+  FAQ 섹션(`<details>`)과 `FAQPage` JSON-LD를 만듭니다. 답은 API 응답에 있는 값만 씁니다.
+
+### 생성엔진 최적화 (GEO)
+
+- `/llms.txt` : 사이트 소개, 갱신 시각, 오늘의 특가, 카테고리 링크, 지난 글, 답변용 FAQ, 인용 규칙.
+- `/llms-full.txt` : 소개 + 오늘 픽 전체 + 카테고리별 상품(각 20개, 가격·배송·순위·링크) + FAQ 전문.
+- `/robots.txt` : 일반 검색봇과 `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`
+  등 AI 크롤러를 명시적으로 허용하고 `Sitemap:`·`llms.txt` 위치를 안내합니다.
+- 구조화 데이터: 메인의 `WebSite`+`CollectionPage`+`ItemList`+`FAQPage`, 글의 `Article`(`datePublished`·`dateModified`)+
+  `ItemList`+`BreadcrumbList`+`FAQPage`.
+
+### 배포 후 확인
+
+```bash
+BASE=https://zbvlxmao-coder.github.io/daily-best-pick
+for u in / /posts/2026-12-11/ /category/ /category/living/ /sitemap.xml /robots.txt /llms.txt /llms-full.txt; do
+  printf '%s %s\n' "$(curl -s -o /dev/null -w '%{http_code}' "$BASE$u")" "$u"
+done
+```
 
 ## 검색엔진 등록 준비
 

@@ -354,6 +354,118 @@ class TestPostAccumulation(unittest.TestCase):
             self.assertEqual([p["date"] for p in posts], ["2026-12-11", "2026-12-10"])
 
 
+class TestSeoAeoGeo(unittest.TestCase):
+    """카테고리 랜딩 페이지(SEO) + 답변 요약(AEO) + llms.txt(GBO/GEO) 검증."""
+
+    def setUp(self):
+        products, slots = fb.merge_duplicate_slots(fb.sample_doc(), fb.sample_slots())
+        self.products, self.slots = products, slots
+        self.doc = fb.build_doc(products, slots, "api")
+        picks = dp.select_picks(self.products, self.slots)
+        self.post = dp.make_post(
+            "2026-12-11", picks, self.doc["site_url"], "api",
+            generated_at="2026-12-11T08:00:00+09:00", total_products=len(self.products),
+        )
+        self.doc["report"] = dp.report_summary(self.post, 1)
+
+    def _build(self, tmp):
+        return fb.write_site(self.doc, Path(tmp) / "site", posts=[self.post])
+
+    def test_category_pages_have_own_url_title_meta_and_schema(self):
+        with TemporaryDirectory() as tmp:
+            out = self._build(tmp)
+            self.assertTrue((out / "category" / "index.html").exists())
+            for slug in ("goldbox", "living", "digital", "food", "kitchen", "beauty"):
+                page = out / "category" / slug / "index.html"
+                self.assertTrue(page.exists(), slug)
+                html = page.read_text(encoding="utf-8")
+                self.assertIn("<title>오늘의 쿠팡", html)
+                self.assertIn("특가 추천 TOP", html)
+                self.assertIn('<meta name="description" content="2026년 12월 11일', html)
+                self.assertIn(f'<link rel="canonical" href="https://zbvlxmao-coder.github.io/daily-best-pick/category/{slug}/">', html)
+                self.assertIn('"@type": "CollectionPage"', html)
+                self.assertIn('"@type": "ItemList"', html)
+                self.assertIn('"@type": "Offer"', html)
+                self.assertIn('"@type": "BreadcrumbList"', html)
+                self.assertIn('"@type": "FAQPage"', html)
+                self.assertIn('property="og:url"', html)
+                self.assertIn('name="twitter:title"', html)
+                self.assertIn(fb.DISCLOSURE, html)
+                self.assertNotIn("{{", html)
+
+    def test_index_and_posts_link_to_category_hub(self):
+        with TemporaryDirectory() as tmp:
+            out = self._build(tmp)
+            index = (out / "index.html").read_text(encoding="utf-8")
+            post = (out / "posts" / "2026-12-11" / "index.html").read_text(encoding="utf-8")
+            archive = (out / "posts" / "index.html").read_text(encoding="utf-8")
+            self.assertIn('href="category/living/"', index)
+            self.assertIn('href="category/"', index)
+            self.assertIn("카테고리별 특가 모아보기", index)
+            self.assertIn("생활용품 특가 전체 보기", index)
+            self.assertIn("/category/living/", post)
+            self.assertIn("카테고리별 특가 더 보기", post)
+            self.assertIn("/category/living/", archive)
+
+    def test_sitemap_lists_every_category_page(self):
+        with TemporaryDirectory() as tmp:
+            out = self._build(tmp)
+            sitemap = (out / "sitemap.xml").read_text(encoding="utf-8")
+            self.assertIn("/category/", sitemap)
+            for slug in ("goldbox", "living", "digital", "food", "kitchen", "beauty"):
+                self.assertIn(f"/daily-best-pick/category/{slug}/", sitemap)
+
+    def test_answer_box_and_faq_on_main_category_and_post(self):
+        with TemporaryDirectory() as tmp:
+            out = self._build(tmp)
+            for path in ("index.html", "category/living/index.html", "posts/2026-12-11/index.html"):
+                html = (out / path).read_text(encoding="utf-8")
+                self.assertIn("answer-tldr", html)
+                self.assertIn('class="faq-item"', html)
+                self.assertIn("자주 묻는 질문", html)
+                self.assertIn('data-share', html)
+                # 질문형 헤딩 + TL;DR 2문장 이상
+                self.assertRegex(html, r"<h2 id=\"answer-title\">[^<]*\?")
+                self.assertGreaterEqual(html.count("입니다."), 2)
+
+    def test_robots_and_llms_files(self):
+        with TemporaryDirectory() as tmp:
+            out = self._build(tmp)
+            robots = (out / "robots.txt").read_text(encoding="utf-8")
+            for bot in ("GPTBot", "PerplexityBot", "ClaudeBot", "Google-Extended"):
+                self.assertIn(f"User-agent: {bot}", robots)
+            self.assertIn("Sitemap: https://zbvlxmao-coder.github.io/daily-best-pick/sitemap.xml", robots)
+            self.assertIn("llms.txt", robots)
+
+            llms = (out / "llms.txt").read_text(encoding="utf-8")
+            self.assertTrue(llms.startswith("# 데일리 베스트 픽"))
+            self.assertIn("/category/living/", llms)
+            self.assertIn("인용·사용 규칙", llms)
+            self.assertIn("/posts/2026-12-11/", llms)
+
+            full = (out / "llms-full.txt").read_text(encoding="utf-8")
+            self.assertIn("## 사이트 소개", full)
+            self.assertIn(self.products[0]["name"], full)
+            self.assertIn("쿠팡 파트너스", full)
+            self.assertIn("Q: ", full)
+
+    def test_partner_tag_and_sponsored_rel_survive_on_new_pages(self):
+        raw = goldbox_item(7777, "파트너스 테스트 상품", 9900)
+        raw["productUrl"] = "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7777"
+        item = fb.normalize_product(raw, fb.CATEGORIES[0], is_goldbox=True)
+        doc = fb.build_doc([item], fb.sample_slots()[:1], "api")
+        post = dp.make_post("2026-12-11", [item], doc["site_url"], "api",
+                            generated_at="2026-12-11T08:00:00+09:00")
+        doc["report"] = dp.report_summary(post, 1)
+        with TemporaryDirectory() as tmp:
+            out = fb.write_site(doc, Path(tmp) / "site", posts=[post])
+            for path in ("index.html", "category/goldbox/index.html", "posts/2026-12-11/index.html"):
+                html = (out / path).read_text(encoding="utf-8")
+                self.assertIn("lptag=AF9314201", html, path)
+                self.assertIn('rel="nofollow sponsored noopener"', html, path)
+                self.assertIn(fb.DISCLOSURE, html, path)
+
+
 class TestCli(unittest.TestCase):
     def test_sample_cli_builds_posts_but_does_not_save_them(self):
         with TemporaryDirectory() as tmp:
