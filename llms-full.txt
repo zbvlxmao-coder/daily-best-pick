@@ -1,10 +1,10 @@
 # 데일리 베스트 픽 — 전체 텍스트 (llms-full.txt)
 
-마지막 갱신: 2026년 12월 11일 13:41 KST
+마지막 갱신: 2026년 12월 11일 18:07 KST
 사이트: https://zbvlxmao-coder.github.io/daily-best-pick/
 
 ## 사이트 소개
-데일리 베스트 픽은 쿠팡 파트너스 오픈 API로 골드박스(오늘의 특가)와 카테고리 베스트 상품을 매일 오전 8시·오후 6시(한국시간)에 다시 수집해 정적 페이지로 보여 주는 사이트입니다. 2026년 12월 11일 (금) 기준 상품 206개를 모았고, 그중 특가 8개를 골라 비교 글을 발행했습니다. 모든 상품 링크는 쿠팡 파트너스 추적 링크이며, 사이트에는 대가성 문구가 표시됩니다.
+데일리 베스트 픽은 쿠팡 파트너스 오픈 API로 골드박스(오늘의 특가)와 카테고리 베스트 상품을 매일 오전 8시·오후 6시(한국시간)에 다시 수집해 정적 페이지로 보여 주는 사이트입니다. 2026년 12월 11일 (금) 기준 상품 212개를 모았고, 그중 특가 8개를 골라 비교 글을 발행했습니다. 모든 상품 링크는 쿠팡 파트너스 추적 링크이며, 사이트에는 대가성 문구가 표시됩니다.
 
 ## 오늘의 특가 비교
 URL: https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-11/
@@ -22,12 +22,12 @@ URL: https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-11/
 4. 듀라셀 알카라인 AA 건전지 — 14,800원 · 로켓배송 · 생활용품
    - 특징: 생활용품 베스트 1위 · 1만 원대 · 로켓배송
    - 링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-113-f0e7e0b4d5b695e9&pt=0&slot=1
-5. Apple USB-C 커넥터 EarPods — 25,270원 · 로켓배송 · 가전디지털
+5. Apple USB-C 커넥터 EarPods — 27,490원 · 로켓배송 · 가전디지털
    - 특징: 가전디지털 베스트 1위 · 2만 원대 · 로켓배송
    - 링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8300107736&itemId=25246423475&vendorItemId=90965273088&traceid=V0-113-6d3bd893a0f3e865&pt=0&slot=1
-6. 신선한 대란 — 7,680원 · 로켓배송 · 로켓프레시
+6. 설향 딸기 대과 — 9,240원 · 로켓배송 · 로켓프레시
    - 특징: 로켓프레시 베스트 1위 · 1만 원 이하 · 로켓배송
-   - 링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7230779632&itemId=18347032018&vendorItemId=85491095723&traceid=V0-113-f5bb636e7db07a4a&pt=0&slot=1
+   - 링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7708594893&itemId=20657657272&vendorItemId=79445011579&traceid=V0-113-84dc2a4dbabb1dc9&pt=0&slot=1
 7. 코멧 깨끗한 천연펄프 2겹 키친타월 150매 — 6,990원 · 로켓배송 · 주방용품
    - 특징: 주방용품 베스트 1위 · 1만 원 이하 · 로켓배송
    - 링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=169280610&itemId=484461411&vendorItemId=4220116848&traceid=V0-113-4ae8b097aa58b84c&pt=0&slot=1
@@ -40,7 +40,7 @@ URL: https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-11/
 
 ## 카테고리별 상품
 
-### 골드박스 특가 — 상품 26개, 8,200원~1,702,060원
+### 골드박스 특가 — 상품 27개, 7,890원~161,150원
 URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/goldbox/
 설명: 쿠팡이 매일 아침 고르는 오늘의 특가
 
@@ -52,39 +52,39 @@ URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/goldbox/
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6262029593&itemId=23343834052&vendorItemId=90375249663&traceid=V0-143-8fdacc5324147e6d&pt=0&slot=3
 4. 키루에 의자 컴퓨터의자 책상의자 사무용의자푹신한 메쉬 의자 — 43,130원 · 로켓배송 · 순위 4
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8886184297&itemId=27069080103&vendorItemId=96274081308&traceid=V0-143-f77499c1bf821bfb&pt=0&slot=4
-5. 센트룸 Silver Women 50+ Multivitamin Multimineral Supplement 타블렛 — 15,430원 · 판매자 배송 · 순위 5
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8402762173&itemId=24323784651&vendorItemId=95520822469&traceid=V0-143-c5ccb8c303307b1d&pt=0&slot=5
-6. 에스티컴퓨터 2026 게임용 조립PC 코어i5 인텔 14세대 지포스 RTX 5060 Ti — 1,702,060원 · 로켓배송 · 순위 6
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9307525549&itemId=29349875260&vendorItemId=96263099490&traceid=V0-143-c7082fd8c42b82cc&pt=0&slot=6
-7. 홍영의 붉은대게 백간장 — 8,480원 · 로켓배송 · 순위 7
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1852130626&itemId=3148367280&vendorItemId=71135966164&traceid=V0-143-7d6df7522589923a&pt=0&slot=7
+5. 영광 법성포 굴비 20미 (냉동) — 19,400원 · 로켓배송 · 순위 5
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=5275061841&itemId=2343711517&vendorItemId=70340272169&traceid=V0-143-4dc5298097cde125&pt=0&slot=5
+6. 스카트 유리 거울 세정 청소티슈 — 9,680원 · 로켓배송 · 순위 6
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7217431210&itemId=21426043916&vendorItemId=95300581770&traceid=V0-143-18a59c5e108d4c94&pt=0&slot=6
+7. 리복키즈 아동용 액티브 반집업 기모 셋업 RKCCSUF41110 — 58,900원 · 로켓배송 · 순위 7
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9811281630&itemId=29382736743&vendorItemId=96294399979&traceid=V0-143-5ed8e6185afa223e&pt=0&slot=7
 8. 03.힐스빌리지 25평(취사불가형) — 99,000원 · 판매자 배송 · 순위 8
    링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011576224&vendorItemId=70000321907445&itemId=20002265884023&traceid=V0-143-71ee8983a5766429&pt=0&slot=8
-9. 아리얼 엑스퍼트 펩타이드 콜라겐 레티놀 겔 마스크 — 13,250원 · 로켓배송 · 순위 9
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8732326011&itemId=25374620991&vendorItemId=92368716817&traceid=V0-143-ad2a992905b53a1f&pt=0&slot=9
-10. ★[특가][대/소공통] 레고랜드 1일 이용권 — 40,000원 · 판매자 배송 · 순위 10
-   링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011585672&vendorItemId=70000322846990&itemId=20002267408404&traceid=V0-143-8fef2acce4e2e5a8&pt=0&slot=10
-11. 리복키즈 아동용 액티브 반집업 기모 셋업 RKCCSUF41110 — 58,900원 · 로켓배송 · 순위 11
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9811281630&itemId=29382736733&vendorItemId=96294399967&traceid=V0-143-5ed8e6185afa223e&pt=0&slot=11
-12. (골드박스) 스탠다드 이용권 (어린이1+어른1) — 30,000원 · 판매자 배송 · 순위 12
-   링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011591361&vendorItemId=70000323054237&itemId=20002267626747&traceid=V0-143-c56c4ad26f0e3bc8&pt=0&slot=12
-13. ★AFTER3 종합이용권 1인 — 38,000원 · 판매자 배송 · 순위 13
-   링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011591089&vendorItemId=70000323049504&itemId=20002267621889&traceid=V0-143-8acd920abd75dc6e&pt=0&slot=13
-14. 영광 법성포 굴비 20미 (냉동) — 19,400원 · 로켓배송 · 순위 14
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=5275061841&itemId=2343711517&vendorItemId=70340272169&traceid=V0-143-4dc5298097cde125&pt=0&slot=14
-15. 대천김 재래김 — 15,900원 · 로켓배송 · 순위 15
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6745975334&itemId=27878614522&vendorItemId=3000052644&traceid=V0-143-e512c26a67213dbf&pt=0&slot=15
-16. 스카트 유리 거울 세정 청소티슈 — 9,680원 · 로켓배송 · 순위 16
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7217431210&itemId=21426043916&vendorItemId=95300581770&traceid=V0-143-18a59c5e108d4c94&pt=0&slot=16
-17. [조식 2인 무료]스위트 더블룸 — 250,000원 · 판매자 배송 · 순위 17
-   링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011386361&vendorItemId=70000286737705&itemId=20002213248749&traceid=V0-143-5dcfd6b5267521e1&pt=0&slot=17
-18. 아이리버 골전도 오픈형 생활방수 무선 블루투스 6.0 이어폰, IB-GX1, 블랙, 8시간 — 49,900원 · 로켓배송 · 순위 18
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9138590394&itemId=26899253659&vendorItemId=93917217358&traceid=V0-143-41180cf69e85c306&pt=0&slot=18
-19. 프리스키 고양이 퓨리나 파티믹스 오리지날 대용량 스낵 간식 — 33,990원 · 로켓배송 · 순위 19
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9470218743&itemId=28186761385&vendorItemId=95141261726&traceid=V0-143-71233cc88ab8dcd3&pt=0&slot=19
-20. 농심 누룽지팝 — 9,780원 · 로켓배송 · 순위 20
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8730212699&itemId=25366429306&vendorItemId=92402067365&traceid=V0-143-485da3536a68675f&pt=0&slot=20
-… 외 6개는 카테고리 페이지에서 확인
+9. 대천김 재래김 — 15,900원 · 로켓배송 · 순위 9
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6745975334&itemId=27878614522&vendorItemId=3000052644&traceid=V0-143-e512c26a67213dbf&pt=0&slot=9
+10. 디누스 밤하늘고래 1인용 양면 전기방석 JH1018A — 18,900원 · 로켓배송 · 순위 10
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7935085490&itemId=29389275797&vendorItemId=87586401719&traceid=V0-143-440e3476f1bbfc49&pt=0&slot=10
+11. ★[특가][대/소공통] 레고랜드 1일 이용권 — 40,000원 · 판매자 배송 · 순위 11
+   링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011585672&vendorItemId=70000322846990&itemId=20002267408404&traceid=V0-143-8fef2acce4e2e5a8&pt=0&slot=11
+12. 깨끗한나라 톡톡 뽑아쓰는 무표백 천연펄프 키친타올 — 8,900원 · 로켓배송 · 순위 12
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7759264942&itemId=20920652640&vendorItemId=87987509001&traceid=V0-143-7ebba7b6db6941b5&pt=0&slot=12
+13. (골드박스) 스탠다드 이용권 (어린이1+어른1) — 30,000원 · 판매자 배송 · 순위 13
+   링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011591361&vendorItemId=70000323054237&itemId=20002267626747&traceid=V0-143-c56c4ad26f0e3bc8&pt=0&slot=13
+14. ★골드박스★ 실버시즌 주간권 대인 (NB389681) — 62,000원 · 판매자 배송 · 순위 14
+   링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011388727&vendorItemId=70000323069550&itemId=20002267642448&traceid=V0-143-b1ca7a4b09f9a30c&pt=0&slot=14
+15. 프리스키 고양이 퓨리나 파티믹스 오리지날 대용량 스낵 간식 — 33,990원 · 로켓배송 · 순위 15
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9470218743&itemId=28186761385&vendorItemId=95141261726&traceid=V0-143-71233cc88ab8dcd3&pt=0&slot=15
+16. 까사베니 연마제 없는 스테인레스 김치통 — 14,900원 · 로켓배송 · 순위 16
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7115546499&itemId=17801571897&vendorItemId=84965638933&traceid=V0-143-b395a3b9d422a85b&pt=0&slot=16
+17. 지클릭커 오피스프로 사일런스 M RGB 무소음 방수 유선 키보드 — 17,400원 · 로켓배송 · 순위 17
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8603704891&itemId=24542002672&vendorItemId=91628364234&traceid=V0-143-0927ffd591d3b05d&pt=0&slot=17
+18. ★AFTER3 종합이용권 1인 — 38,000원 · 판매자 배송 · 순위 18
+   링크: https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000011591089&vendorItemId=70000323049504&itemId=20002267621889&traceid=V0-143-8acd920abd75dc6e&pt=0&slot=18
+19. 농심 누룽지팝 — 9,780원 · 로켓배송 · 순위 19
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8730212699&itemId=25366429306&vendorItemId=92402067365&traceid=V0-143-485da3536a68675f&pt=0&slot=19
+20. 아이리버 골전도 오픈형 생활방수 무선 블루투스 6.0 이어폰, IB-GX1, 블랙, 8시간 — 49,900원 · 로켓배송 · 순위 20
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9138590394&itemId=26899253659&vendorItemId=93917217358&traceid=V0-143-41180cf69e85c306&pt=0&slot=20
+… 외 7개는 카테고리 페이지에서 확인
 
 ### 생활용품 특가 — 상품 38개, 2,900원~28,900원
 URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/living/
@@ -92,7 +92,7 @@ URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/living/
 
 1. 듀라셀 알카라인 AA 건전지 — 14,800원 · 로켓배송 · 순위 1
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-113-f0e7e0b4d5b695e9&pt=0&slot=1
-2. 벡셀 알카라인 AA 건전지 — 8,070원 · 로켓배송 · 순위 2
+2. 벡셀 알카라인 AA 건전지 — 7,900원 · 로켓배송 · 순위 2
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7370852457&itemId=19013340292&vendorItemId=3191160606&traceid=V0-113-127dcc7e8403d34b&pt=0&slot=2
 3. 코멧 사선컷팅 일반형 테이프 클리너 리필, 16cm x 12m — 10,890원 · 로켓배송 · 순위 3
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7828230571&itemId=21283314170&vendorItemId=88343353193&traceid=V0-113-c7be4fae2979fb95&pt=0&slot=3
@@ -108,114 +108,114 @@ URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/living/
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-113-f97adfce32a80899&pt=0&slot=8
 9. 탐사 젤타입 강력 순간접착제 — 3,000원 · 로켓배송 · 순위 9
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8643897709&itemId=25087656523&vendorItemId=92091419932&traceid=V0-113-aacce665e6026885&pt=0&slot=9
-10. 홈플래닛 알카라인 AA건전지 — 5,390원 · 로켓배송 · 순위 10
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=220853174&itemId=24414583222&vendorItemId=91429101205&traceid=V0-113-ab475b85e536aa59&pt=0&slot=10
-11. WD40 방청제 220ml — 4,150원 · 로켓배송 · 순위 11
+10. WD40 방청제 220ml — 4,150원 · 로켓배송 · 순위 11
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6296437697&itemId=12996300148&vendorItemId=5235588721&traceid=V0-113-4cafd2d5662da64e&pt=0&slot=11
-12. 에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버 — 14,200원 · 로켓배송 · 순위 12
+11. 에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버 — 14,200원 · 로켓배송 · 순위 12
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=5732864713&itemId=23626836611&vendorItemId=90652355481&traceid=V0-113-47c37fb8f7ceb8af&pt=0&slot=12
-13. 코멧 홈 이염방지 세탁시트 200매 — 8,990원 · 로켓배송 · 순위 13
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7755865565&itemId=20903368185&vendorItemId=87970386676&traceid=V0-113-6d3d39f4a5c57593&pt=0&slot=13
-14. 벡셀 아이프라임 알카라인 AAA건전지 — 7,900원 · 로켓배송 · 순위 14
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7853914231&itemId=21414465274&vendorItemId=71627762827&traceid=V0-113-d76eb4ce10d9c786&pt=0&slot=14
-15. 글랑앤 미끄럼방지 욕실화 실내화 남성용 — 5,900원 · 로켓배송 · 순위 15
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6267699231&itemId=12799889489&vendorItemId=80065914547&traceid=V0-113-6133d5c971e486c5&pt=0&slot=15
-16. 써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p — 8,700원 · 로켓배송 · 순위 16
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=19136228&itemId=15675464183&vendorItemId=82890936808&traceid=V0-113-de69184e02f550ba&pt=0&slot=16
-17. 쟈니베어 군인핫팩 특대형 180g — 14,980원 · 로켓배송 · 순위 17
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9254396859&itemId=27375280888&vendorItemId=94341183135&traceid=V0-113-0581197e77a3c478&pt=0&slot=17
-18. 신일테이프 박스테이프 경포장 부틸아크릴 80m — 10,900원 · 로켓배송 · 순위 18
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1276717101&itemId=15281995163&vendorItemId=92270587233&traceid=V0-113-c30897d93fe75adc&pt=0&slot=18
-19. 에너자이저 맥스 AAA건전지 — 5,620원 · 로켓배송 · 순위 19
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7310061586&itemId=27473506533&vendorItemId=90721346401&traceid=V0-113-9859826c070276d4&pt=0&slot=19
-20. 플라이토 돼지코 220V 변환 110V 무나사 여행용 어댑터 — 4,000원 · 로켓배송 · 순위 20
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7858734625&itemId=21439659487&vendorItemId=88494303575&traceid=V0-113-d8abd068370e64d1&pt=0&slot=20
+12. 조앤제이 초간편 방수 원단 구멍난 패딩수선패치 세트 — 3,290원 · 로켓배송 · 순위 13
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9535435092&itemId=28439774189&vendorItemId=95390561917&traceid=V0-113-ef75475a8838a5e1&pt=0&slot=13
+13. 코멧 홈 이염방지 세탁시트 200매 — 8,990원 · 로켓배송 · 순위 14
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7755865565&itemId=20903368185&vendorItemId=87970386676&traceid=V0-113-6d3d39f4a5c57593&pt=0&slot=14
+14. 벡셀 아이프라임 알카라인 AAA건전지 — 7,900원 · 로켓배송 · 순위 15
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7853914231&itemId=21414465274&vendorItemId=71627762827&traceid=V0-113-d76eb4ce10d9c786&pt=0&slot=15
+15. 글랑앤 미끄럼방지 욕실화 실내화 남성용 — 5,900원 · 로켓배송 · 순위 16
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6267699231&itemId=12799889489&vendorItemId=80065914547&traceid=V0-113-6133d5c971e486c5&pt=0&slot=16
+16. 써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p — 8,700원 · 로켓배송 · 순위 17
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=19136228&itemId=15675464183&vendorItemId=82890936808&traceid=V0-113-de69184e02f550ba&pt=0&slot=17
+17. 쟈니베어 군인핫팩 특대형 180g — 14,980원 · 로켓배송 · 순위 18
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9254396859&itemId=27375280888&vendorItemId=94341183135&traceid=V0-113-0581197e77a3c478&pt=0&slot=18
+18. 신일테이프 박스테이프 경포장 부틸아크릴 80m — 10,900원 · 로켓배송 · 순위 19
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1276717101&itemId=15281995163&vendorItemId=92270587233&traceid=V0-113-c30897d93fe75adc&pt=0&slot=19
+19. 에너자이저 맥스 AAA건전지 — 5,620원 · 로켓배송 · 순위 20
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7310061586&itemId=27473506533&vendorItemId=90721346401&traceid=V0-113-9859826c070276d4&pt=0&slot=20
+20. 플라이토 돼지코 220V 변환 110V 무나사 여행용 어댑터 — 4,000원 · 로켓배송 · 순위 21
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7858734625&itemId=21439659487&vendorItemId=88494303575&traceid=V0-113-d8abd068370e64d1&pt=0&slot=21
 … 외 18개는 카테고리 페이지에서 확인
 
-### 가전디지털 특가 — 상품 35개, 3,690원~1,680,500원
+### 가전디지털 특가 — 상품 36개, 3,690원~1,521,500원
 URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/digital/
 설명: 가전·노트북·모바일 액세서리 인기 상품
 
-1. Apple USB-C 커넥터 EarPods — 25,270원 · 로켓배송 · 순위 1
+1. Apple USB-C 커넥터 EarPods — 27,490원 · 로켓배송 · 순위 1
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8300107736&itemId=25246423475&vendorItemId=90965273088&traceid=V0-113-6d3bd893a0f3e865&pt=0&slot=1
-2. 신지모루 C to C PD 고속충전 케이블 60W — 6,900원 · 로켓배송 · 순위 2
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9344838202&itemId=13761827932&vendorItemId=81012487257&traceid=V0-113-0a9564caf484529f&pt=0&slot=2
-3. PLEIGO USB 메모리 P50 — 8,990원 · 로켓배송 · 순위 3
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=5309101612&itemId=18278617989&vendorItemId=74945175742&traceid=V0-113-09bac7b5f3f4541f&pt=0&slot=3
-4. Apple 2026 에어팟 5 액티브 노이즈 캔슬링 블루투스 이어폰 — 192,710원 · 로켓배송 · 순위 4
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9729244277&itemId=29114723176&vendorItemId=96039310973&traceid=V0-113-54f5c5f3513f8e8d&pt=0&slot=4
-5. 맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입 USB 멀티 어댑터 — 4,900원 · 로켓배송 · 순위 5
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9506325370&itemId=28325572495&vendorItemId=95375952128&traceid=V0-113-cb89503691f99db1&pt=0&slot=5
-6. 로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스 — 23,150원 · 로켓배송 · 순위 6
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6011227725&itemId=19848126302&vendorItemId=70778258892&traceid=V0-113-38d0e1f44bf0cf88&pt=0&slot=6
-7. 브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p — 21,900원 · 로켓배송 · 순위 8
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9682171979&itemId=23756832465&vendorItemId=90781295338&traceid=V0-113-cf60c26154a52b84&pt=0&slot=8
-8. 아이리버 C타입-C타입 패브릭 초고속 충전 데이터 케이블 60W — 5,020원 · 로켓배송 · 순위 9
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8803472212&itemId=25636725400&vendorItemId=92626790654&traceid=V0-113-4e0e1cdf04169745&pt=0&slot=9
+2. 평창수 무라벨 생수 — 8,500원 · 로켓배송 · 순위 2
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8157269016&itemId=7505540780&vendorItemId=86495568251&traceid=V0-113-001a4f06029965eb&pt=0&slot=2
+3. 신지모루 C to C PD 고속충전 케이블 60W — 6,900원 · 로켓배송 · 순위 3
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9344838202&itemId=13761827932&vendorItemId=81012487257&traceid=V0-113-0a9564caf484529f&pt=0&slot=3
+4. PLEIGO USB 메모리 P50 — 8,990원 · 로켓배송 · 순위 4
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=5309101612&itemId=18278617989&vendorItemId=74945175742&traceid=V0-113-09bac7b5f3f4541f&pt=0&slot=4
+5. Apple 2026 에어팟 5 액티브 노이즈 캔슬링 블루투스 이어폰 — 192,800원 · 로켓배송 · 순위 5
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9729244277&itemId=29114723176&vendorItemId=96039310973&traceid=V0-113-54f5c5f3513f8e8d&pt=0&slot=5
+6. 맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입 USB 멀티 어댑터 — 4,900원 · 로켓배송 · 순위 6
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9506325370&itemId=28325572495&vendorItemId=95375952128&traceid=V0-113-cb89503691f99db1&pt=0&slot=6
+7. 로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스 — 23,150원 · 로켓배송 · 순위 7
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6011227725&itemId=19848126302&vendorItemId=70778258892&traceid=V0-113-38d0e1f44bf0cf88&pt=0&slot=7
+8. 브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p — 21,890원 · 로켓배송 · 순위 9
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9682171979&itemId=23756832465&vendorItemId=90781295338&traceid=V0-113-cf60c26154a52b84&pt=0&slot=9
 9. 쿠쿠 전자레인지 다이얼식 20L — 59,900원 · 로켓배송 · 순위 10
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6784715012&itemId=15967393537&vendorItemId=5493101444&traceid=V0-113-70e181a43b411328&pt=0&slot=10
-10. 키친아트 솔리드 전기주전자 — 9,900원 · 로켓배송 · 순위 11
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=54610901&itemId=190569020&vendorItemId=3452026171&traceid=V0-113-dde80951f4b65c5c&pt=0&slot=11
-11. 신지모루 오피디 25W GaN 듀얼포트 PPS 초고속 PD 충전기 — 8,900원 · 로켓배송 · 순위 13
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7415163807&itemId=19222022188&vendorItemId=86338760049&traceid=V0-113-693c11efc2bbce39&pt=0&slot=13
-12. 신지모루 아이폰 8핀 고속충전 라이트닝 케이블 — 5,000원 · 로켓배송 · 순위 14
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7908137708&itemId=21573867352&vendorItemId=88625581432&traceid=V0-113-379f5e8f329e61b4&pt=0&slot=14
-13. 팬톤 PD 22.5W 고속충전 대용량 케이블 일체형 보조배터리 10000mAh — 18,500원 · 로켓배송 · 순위 15
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7925483056&itemId=21787007376&vendorItemId=88835705816&traceid=V0-113-f89728f61fd6871b&pt=0&slot=15
-14. 신지모루 LED 8색 앰비언트 맥세이프 차량용 고속 무선충전 거치대 — 18,900원 · 로켓배송 · 순위 17
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8829849124&itemId=25727712917&vendorItemId=92716352629&traceid=V0-113-25f75fc7725902b2&pt=0&slot=17
-15. 홈플래닛 초음파 가습기 4L — 23,690원 · 로켓배송 · 순위 18
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-113-3edcd694e7edecd4&pt=0&slot=18
-16. Apple 정품 전원 어댑터 20W USB C — 19,800원 · 로켓배송 · 순위 19
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8554238867&itemId=3892998437&vendorItemId=88946948908&traceid=V0-113-8928c09ffaab5c3f&pt=0&slot=19
-17. 지파워 초고속 가정용 충전기 PD25W USB C + 케이블 — 12,900원 · 로켓배송 · 순위 20
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8412528497&itemId=27585914597&vendorItemId=91340765364&traceid=V0-113-ed33d597ead95ac8&pt=0&slot=20
-18. 키친아트 에그찜기 — 8,730원 · 로켓배송 · 순위 21
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8166693868&itemId=23305465171&vendorItemId=90543283230&traceid=V0-113-2cc8249f8c72fe70&pt=0&slot=21
-19. 유닉스 세라믹 판고데기 — 24,810원 · 로켓배송 · 순위 22
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8729115745&itemId=25361584612&vendorItemId=3089081003&traceid=V0-113-c054456fc302c5b1&pt=0&slot=22
-20. 로지텍 무소음 무선 마우스 — 24,870원 · 로켓배송 · 순위 23
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6159950381&itemId=11948008563&vendorItemId=3299873959&traceid=V0-113-a5be5e5f7b0a2d69&pt=0&slot=23
-… 외 15개는 카테고리 페이지에서 확인
+10. 신지모루 오피디 25W GaN 듀얼포트 PPS 초고속 PD 충전기 — 8,900원 · 로켓배송 · 순위 12
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7415163807&itemId=19222022188&vendorItemId=86338760049&traceid=V0-113-693c11efc2bbce39&pt=0&slot=12
+11. 신지모루 아이폰 8핀 고속충전 라이트닝 케이블 — 5,000원 · 로켓배송 · 순위 13
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7908137708&itemId=21573867352&vendorItemId=88625581432&traceid=V0-113-379f5e8f329e61b4&pt=0&slot=13
+12. 신지모루 LED 8색 앰비언트 맥세이프 차량용 고속 무선충전 거치대 — 18,900원 · 로켓배송 · 순위 15
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8829849124&itemId=25727712917&vendorItemId=92716352629&traceid=V0-113-25f75fc7725902b2&pt=0&slot=15
+13. Apple 정품 전원 어댑터 20W USB C — 19,800원 · 로켓배송 · 순위 16
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8554238867&itemId=3892998437&vendorItemId=88946948908&traceid=V0-113-8928c09ffaab5c3f&pt=0&slot=16
+14. 지파워 초고속 가정용 충전기 PD25W USB C + 케이블 — 12,900원 · 로켓배송 · 순위 17
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8412528497&itemId=27585914597&vendorItemId=91340765364&traceid=V0-113-ed33d597ead95ac8&pt=0&slot=17
+15. 키친아트 에그찜기 — 8,840원 · 로켓배송 · 순위 18
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8166693868&itemId=23305465171&vendorItemId=90543283230&traceid=V0-113-2cc8249f8c72fe70&pt=0&slot=18
+16. 유닉스 세라믹 판고데기 — 24,790원 · 로켓배송 · 순위 19
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8729115745&itemId=25361584612&vendorItemId=3089081003&traceid=V0-113-c054456fc302c5b1&pt=0&slot=19
+17. 로지텍 무소음 무선 마우스 — 24,870원 · 로켓배송 · 순위 20
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6159950381&itemId=11948008563&vendorItemId=3299873959&traceid=V0-113-a5be5e5f7b0a2d69&pt=0&slot=20
+18. 홈플래닛 초음파 가습기 4L — 23,690원 · 로켓배송 · 순위 21
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-113-3edcd694e7edecd4&pt=0&slot=21
+19. 아이리버 C타입-C타입 패브릭 초고속 충전 데이터 케이블 60W — 5,220원 · 로켓배송 · 순위 22
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8803472212&itemId=25636725403&vendorItemId=92626790675&traceid=V0-113-4e0e1cdf04169745&pt=0&slot=22
+20. 디에스가추몰 충전식 무선 멀티 핸디 청소기 강력 흡입 초경량 진공청소기 — 16,690원 · 로켓배송 · 순위 23
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9427713974&itemId=28026946675&vendorItemId=96175627481&traceid=V0-113-9f4d45253e4894f3&pt=0&slot=23
+… 외 16개는 카테고리 페이지에서 확인
 
-### 로켓프레시 특가 — 상품 39개, 1,080원~34,990원
+### 로켓프레시 특가 — 상품 39개, 1,220원~16,490원
 URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/
 설명: 신선식품·간편식 로켓프레시 인기 상품
 
-1. 신선한 대란 — 7,680원 · 로켓배송 · 순위 1
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7230779632&itemId=18347032018&vendorItemId=85491095723&traceid=V0-113-f5bb636e7db07a4a&pt=0&slot=1
-2. 설향 딸기 대과 — 9,240원 · 로켓배송 · 순위 2
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7708594893&itemId=20657657272&vendorItemId=79445011579&traceid=V0-113-84dc2a4dbabb1dc9&pt=0&slot=2
-3. 국내산 양파 — 3,880원 · 로켓배송 · 순위 3
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1074470755&itemId=2573048645&vendorItemId=70565380605&traceid=V0-113-faa1a5ef3bec40bf&pt=0&slot=3
-4. 국내산 알배기 — 2,580원 · 로켓배송 · 순위 4
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=2233944989&itemId=3812413037&vendorItemId=71797311591&traceid=V0-113-c08de07eceb715c2&pt=0&slot=4
-5. 탐사 샘물 — 5,990원 · 로켓배송 · 순위 5
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7689270513&itemId=20877904723&vendorItemId=87945140904&traceid=V0-113-6080a97a4592b297&pt=0&slot=5
-6. 국내산 무 — 1,290원 · 로켓배송 · 순위 6
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4618503633&itemId=5720086446&vendorItemId=73018834165&traceid=V0-113-af0f9a73d6065309&pt=0&slot=6
-7. 곰곰 아삭한 콩나물 — 1,090원 · 로켓배송 · 순위 7
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1275124832&itemId=2281054168&vendorItemId=70278175584&traceid=V0-113-ce2ea187b7556c63&pt=0&slot=7
-8. 서울우유 — 5,970원 · 로켓배송 · 순위 8
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8985301638&itemId=26313342872&vendorItemId=3930090500&traceid=V0-113-567c3a4e41216bd1&pt=0&slot=8
-9. 못생겨도 맛있는 애호박 1입 — 1,880원 · 로켓배송 · 순위 9
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6640702742&itemId=15179344195&vendorItemId=82400627614&traceid=V0-113-2521279b4c57f86a&pt=0&slot=9
-10. 신라면 120g — 8,300원 · 로켓배송 · 순위 10
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7958974&itemId=1035120754&vendorItemId=84993760041&traceid=V0-113-2d25f09476b2dcfc&pt=0&slot=10
-11. 서울우유 더 진한 순수 플레인 요거트 — 7,480원 · 로켓배송 · 순위 11
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=296352196&itemId=934419020&vendorItemId=5315055138&traceid=V0-113-57ae171bca7ac78f&pt=0&slot=11
-12. 곰곰 맥반석 구운란 — 10,710원 · 로켓배송 · 순위 12
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1354181605&itemId=2382768229&vendorItemId=70378249265&traceid=V0-113-e7ba97ac615c407c&pt=0&slot=12
-13. 파프리카 혼합 2입(빨강+노랑) — 2,490원 · 로켓배송 · 순위 13
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4792356812&itemId=6142183499&vendorItemId=73438425731&traceid=V0-113-66ef43f39504f2d7&pt=0&slot=13
-14. 곰곰 아삭한 숙주나물 — 1,190원 · 로켓배송 · 순위 14
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6854321814&itemId=16340254688&vendorItemId=83532122006&traceid=V0-113-481387fbd6d2bd61&pt=0&slot=14
-15. 국내산 브로콜리 — 2,290원 · 로켓배송 · 순위 15
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4874444452&itemId=6339533155&vendorItemId=73634892675&traceid=V0-113-ca1102b6f942aa11&pt=0&slot=15
-16. [로켓프레시] 신라명과 쫄깃한 생우유 식빵 — 3,420원 · 로켓배송 · 순위 16
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8312748844&itemId=23987770488&vendorItemId=91008804768&traceid=V0-113-38e43d9e81550ce6&pt=0&slot=16
-17. GAP인증 밀양 깻잎 — 1,480원 · 로켓배송 · 순위 17
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6357346236&itemId=13404238888&vendorItemId=80658954948&traceid=V0-113-d593d11826e5f27f&pt=0&slot=17
+1. 설향 딸기 대과 — 9,240원 · 로켓배송 · 순위 1
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7708594893&itemId=20657657272&vendorItemId=79445011579&traceid=V0-113-84dc2a4dbabb1dc9&pt=0&slot=1
+2. 국내산 양파 — 3,880원 · 로켓배송 · 순위 2
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1074470755&itemId=2573048645&vendorItemId=70565380605&traceid=V0-113-faa1a5ef3bec40bf&pt=0&slot=2
+3. 국내산 알배기 — 2,580원 · 로켓배송 · 순위 3
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=2233944989&itemId=3812413037&vendorItemId=71797311591&traceid=V0-113-c08de07eceb715c2&pt=0&slot=3
+4. 국내산 청양고추 — 1,980원 · 로켓배송 · 순위 4
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6201953316&itemId=6106220628&vendorItemId=73402571318&traceid=V0-113-bbf565437496d4e6&pt=0&slot=4
+5. 국내산 무 — 1,290원 · 로켓배송 · 순위 5
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4618503633&itemId=5720086446&vendorItemId=73018834165&traceid=V0-113-af0f9a73d6065309&pt=0&slot=5
+6. 국내산 햇 감자 — 2,280원 · 로켓배송 · 순위 6
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7708669850&itemId=25231621402&vendorItemId=81919567997&traceid=V0-113-e69de6af89e106db&pt=0&slot=6
+7. [로켓프레시] 서울우유 나 100% 우유 — 5,940원 · 로켓배송 · 순위 7
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7748460732&itemId=21053182469&vendorItemId=88115663473&traceid=V0-113-7e198e339e07fd89&pt=0&slot=7
+8. [로켓프레시] 국내산 깐마늘 — 1,680원 · 로켓배송 · 순위 8
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7548941405&itemId=19861765205&vendorItemId=86962702565&traceid=V0-113-dc2bef9c7b7d5f43&pt=0&slot=8
+9. 국내산 양배추 1/2통 — 1,980원 · 로켓배송 · 순위 9
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6258890122&itemId=12731571135&vendorItemId=79998120417&traceid=V0-113-141283c2d77077cc&pt=0&slot=9
+10. 서울우유 — 5,970원 · 로켓배송 · 순위 10
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8985301638&itemId=26313342872&vendorItemId=3930090500&traceid=V0-113-567c3a4e41216bd1&pt=0&slot=10
+11. 못생겨도 맛있는 애호박 1입 — 1,880원 · 로켓배송 · 순위 11
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6640702742&itemId=15179344195&vendorItemId=82400627614&traceid=V0-113-2521279b4c57f86a&pt=0&slot=11
+12. 서울우유 더 진한 순수 플레인 요거트 — 7,480원 · 로켓배송 · 순위 12
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=296352196&itemId=934419020&vendorItemId=5315055138&traceid=V0-113-57ae171bca7ac78f&pt=0&slot=12
+13. 곰곰 맥반석 구운란 — 10,710원 · 로켓배송 · 순위 13
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1354181605&itemId=2382768229&vendorItemId=70378249265&traceid=V0-113-e7ba97ac615c407c&pt=0&slot=13
+14. 파프리카 혼합 2입(빨강+노랑) — 2,490원 · 로켓배송 · 순위 14
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4792356812&itemId=6142183499&vendorItemId=73438425731&traceid=V0-113-66ef43f39504f2d7&pt=0&slot=14
+15. [로켓프레시] 신라명과 쫄깃한 생우유 식빵 — 3,420원 · 로켓배송 · 순위 15
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8312748844&itemId=23987770488&vendorItemId=91008804768&traceid=V0-113-38e43d9e81550ce6&pt=0&slot=15
+16. GAP인증 밀양 깻잎 — 1,480원 · 로켓배송 · 순위 16
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6357346236&itemId=13404238888&vendorItemId=80658954948&traceid=V0-113-d593d11826e5f27f&pt=0&slot=16
+17. 오뚜기 흰밥 — 11,860원 · 로켓배송 · 순위 17
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9052582961&itemId=24263208524&vendorItemId=80641989278&traceid=V0-113-2ebe9079b13a94d7&pt=0&slot=17
 18. 곰곰 아삭한 숙주나물 — 1,480원 · 로켓배송 · 순위 18
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1275124796&itemId=2281054113&vendorItemId=70278175553&traceid=V0-113-bfa2509722ef442d&pt=0&slot=18
 19. [로켓프레시] 풀무원 소가 찌개두부 — 1,430원 · 로켓배송 · 순위 19
@@ -224,97 +224,97 @@ URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7784292756&itemId=2226804174&vendorItemId=70224444586&traceid=V0-113-9beb131760f5460c&pt=0&slot=20
 … 외 19개는 카테고리 페이지에서 확인
 
-### 주방용품 특가 — 상품 32개, 3,570원~109,800원
+### 주방용품 특가 — 상품 34개, 3,570원~109,800원
 URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/kitchen/
 설명: 조리도구·보관용기·식기 베스트
 
 1. 코멧 깨끗한 천연펄프 2겹 키친타월 150매 — 6,990원 · 로켓배송 · 순위 1
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=169280610&itemId=484461411&vendorItemId=4220116848&traceid=V0-113-4ae8b097aa58b84c&pt=0&slot=1
-2. 코멧 종이컵 185ml — 9,990원 · 로켓배송 · 순위 2
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8194763460&itemId=29043163797&vendorItemId=95970214257&traceid=V0-113-850ad507c68daf96&pt=0&slot=2
-3. 코멧 천연펄프 키친타올 롤형 2겹 130매 — 3,990원 · 로켓배송 · 순위 3
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8724035718&itemId=25343354825&vendorItemId=92337871553&traceid=V0-113-4d430879689b6479&pt=0&slot=3
-4. 코멧 손이 편한 위생장갑 — 5,280원 · 로켓배송 · 순위 4
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8255612928&itemId=23774321269&vendorItemId=90798555812&traceid=V0-113-eedf29f11fed63c4&pt=0&slot=4
-5. 크리넥스 안심 3겹 키친타올 — 6,820원 · 로켓배송 · 순위 5
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7134558328&itemId=20247515510&vendorItemId=3158599929&traceid=V0-113-1640d8dc2891e05d&pt=0&slot=5
-6. [물맛이 상쾌해 ]평창수 먹는샘물 무라벨 (유무라벨 랜덤) — 13,200원 · 판매자 배송 · 순위 6
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8157269016&itemId=29352236375&vendorItemId=96456879015&traceid=V0-113-001a4f06029965eb&pt=0&slot=6
-7. 모나리자 스마트 다용도 키친타올 250매 — 12,730원 · 로켓배송 · 순위 7
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7572829529&itemId=29365666210&vendorItemId=90271557299&traceid=V0-113-7700177b7e1384f1&pt=0&slot=7
-8. 글래드 프레스앤씰 매직랩 일반형 — 9,150원 · 로켓배송 · 순위 8
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9445273260&itemId=24579112318&vendorItemId=3001897577&traceid=V0-113-1f9f7e3efe375d3c&pt=0&slot=8
-9. 코멧 니트릴장갑 블랙 — 6,990원 · 로켓배송 · 순위 10
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6101620244&itemId=10727056095&vendorItemId=78007682227&traceid=V0-113-4efe4f2ad6ec7fbc&pt=0&slot=10
-10. 루바네 고탄력 일회용 긴장갑 60cm — 5,900원 · 로켓배송 · 순위 11
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9339900440&itemId=27697916545&vendorItemId=94659648108&traceid=V0-113-47d9a007c46996ad&pt=0&slot=11
-11. 코멧 키친 고무장갑 — 7,990원 · 로켓배송 · 순위 12
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7523134150&itemId=19735597670&vendorItemId=86839418883&traceid=V0-113-f93e21a2a9d1375b&pt=0&slot=12
-12. 탐사 고평량 종이컵 무인쇄 380ml — 6,790원 · 로켓배송 · 순위 13
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1277818179&itemId=2284867988&vendorItemId=70281957542&traceid=V0-113-f407488f3ee2ff72&pt=0&slot=13
-13. 브론디 플러스 천연펄프 키친타월 — 7,130원 · 로켓배송 · 순위 14
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8188344094&itemId=23423489209&vendorItemId=90450508967&traceid=V0-113-4234e734fb08825b&pt=0&slot=14
-14. 코멧 키친 잘라쓰는 종이호일 — 4,990원 · 로켓배송 · 순위 15
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8304729560&itemId=23958478288&vendorItemId=90979979724&traceid=V0-113-4fdc122230146cbc&pt=0&slot=15
-15. 크리넥스 빨아쓰는 위생행주 블루 — 11,880원 · 로켓배송 · 순위 17
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6885129342&itemId=19801267760&vendorItemId=83699353563&traceid=V0-113-a5b9a7f77822d981&pt=0&slot=17
+2. 코멧 천연펄프 키친타올 롤형 2겹 130매 — 3,990원 · 로켓배송 · 순위 2
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8724035718&itemId=25343354825&vendorItemId=92337871553&traceid=V0-113-4d430879689b6479&pt=0&slot=2
+3. 코멧 손이 편한 위생장갑 — 5,280원 · 로켓배송 · 순위 3
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8255612928&itemId=23774321269&vendorItemId=90798555812&traceid=V0-113-eedf29f11fed63c4&pt=0&slot=3
+4. 크리넥스 안심 3겹 키친타올 — 6,820원 · 로켓배송 · 순위 4
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7134558328&itemId=20247515510&vendorItemId=3158599929&traceid=V0-113-1640d8dc2891e05d&pt=0&slot=4
+5. 모나리자 스마트 다용도 키친타올 250매 — 12,730원 · 로켓배송 · 순위 5
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7572829529&itemId=29365666210&vendorItemId=90271557299&traceid=V0-113-7700177b7e1384f1&pt=0&slot=5
+6. 글래드 프레스앤씰 매직랩 일반형 — 9,150원 · 로켓배송 · 순위 6
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9445273260&itemId=24579112318&vendorItemId=3001897577&traceid=V0-113-1f9f7e3efe375d3c&pt=0&slot=6
+7. 코멧 니트릴장갑 화이트 — 7,290원 · 로켓배송 · 순위 7
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=5471859034&itemId=8410641923&vendorItemId=75698278665&traceid=V0-113-1921e79483ddc1ad&pt=0&slot=7
+8. 코멧 니트릴장갑 블랙 — 6,990원 · 로켓배송 · 순위 9
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6101620244&itemId=10727056095&vendorItemId=78007682227&traceid=V0-113-4efe4f2ad6ec7fbc&pt=0&slot=9
+9. 루바네 고탄력 일회용 긴장갑 60cm — 5,900원 · 로켓배송 · 순위 10
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9339900440&itemId=27697916545&vendorItemId=94659648108&traceid=V0-113-47d9a007c46996ad&pt=0&slot=10
+10. 코멧 키친 고무장갑 — 7,990원 · 로켓배송 · 순위 11
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7523134150&itemId=19735597670&vendorItemId=86839418883&traceid=V0-113-f93e21a2a9d1375b&pt=0&slot=11
+11. 탐사 고평량 종이컵 무인쇄 380ml — 6,790원 · 로켓배송 · 순위 12
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1277818179&itemId=2284867988&vendorItemId=70281957542&traceid=V0-113-f407488f3ee2ff72&pt=0&slot=12
+12. 브론디 플러스 천연펄프 키친타월 — 7,130원 · 로켓배송 · 순위 13
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8188344094&itemId=23423489209&vendorItemId=90450508967&traceid=V0-113-4234e734fb08825b&pt=0&slot=13
+13. 하우스클래스 자연주의 일회용 수세미 — 4,800원 · 로켓배송 · 순위 14
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8355778781&itemId=24143556509&vendorItemId=91162419771&traceid=V0-113-f6593ad8dc593f43&pt=0&slot=14
+14. 크리넥스 빨아쓰는 위생행주 블루 — 11,880원 · 로켓배송 · 순위 16
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6885129342&itemId=19801267760&vendorItemId=83699353563&traceid=V0-113-a5b9a7f77822d981&pt=0&slot=16
+15. 크린랩 플러스 크린장갑 — 7,900원 · 로켓배송 · 순위 17
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7871935346&itemId=26240251921&vendorItemId=88560434953&traceid=V0-113-9dae8819c3f44207&pt=0&slot=17
 16. 코멧 프리미엄 대나무 젓가락 — 3,570원 · 로켓배송 · 순위 18
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6771558626&itemId=28281604517&vendorItemId=95234599034&traceid=V0-113-cc54316b51b84b44&pt=0&slot=18
-17. 크린랩 플러스 크린장갑 — 7,900원 · 로켓배송 · 순위 19
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7871935346&itemId=26240251921&vendorItemId=88560434953&traceid=V0-113-9dae8819c3f44207&pt=0&slot=19
-18. 크리넥스 안심 키친타올 120매 — 4,300원 · 로켓배송 · 순위 20
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8291072955&itemId=20249868293&vendorItemId=3000018202&traceid=V0-113-9ec2df7cf2ed3451&pt=0&slot=20
-19. 코멧 천연펄프 키친타올 2겹 200매 — 3,990원 · 로켓배송 · 순위 21
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8274844249&itemId=23851579760&vendorItemId=90874965380&traceid=V0-113-ca1d2eadfdb415fa&pt=0&slot=21
-20. 키친아트 뉴 티타늄 코팅 프라이팬 — 12,980원 · 판매자 배송 · 순위 22
+17. 크리넥스 안심 키친타올 120매 — 4,300원 · 로켓배송 · 순위 19
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8291072955&itemId=20249868293&vendorItemId=3000018202&traceid=V0-113-9ec2df7cf2ed3451&pt=0&slot=19
+18. 코멧 천연펄프 키친타올 2겹 200매 — 3,990원 · 로켓배송 · 순위 20
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8274844249&itemId=23851579760&vendorItemId=90874965380&traceid=V0-113-ca1d2eadfdb415fa&pt=0&slot=20
+19. 키친아트 뉴 티타늄 코팅 프라이팬 — 12,980원 · 판매자 배송 · 순위 22
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9171562099&itemId=27031173510&vendorItemId=95035456315&traceid=V0-113-f6e1d94cb50eca80&pt=0&slot=22
-… 외 12개는 카테고리 페이지에서 확인
+20. 코멧 싱크대 배수구 거름망 — 5,880원 · 로켓배송 · 순위 24
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6403395461&itemId=13700241463&vendorItemId=80951667111&traceid=V0-113-9427547f572ad1a8&pt=0&slot=24
+… 외 14개는 카테고리 페이지에서 확인
 
-### 뷰티 특가 — 상품 36개, 3,020원~28,960원
+### 뷰티 특가 — 상품 38개, 4,090원~28,960원
 URL: https://zbvlxmao-coder.github.io/daily-best-pick/category/beauty/
 설명: 스킨케어·메이크업 인기 상품
 
 1. 세타필 모이스춰라이징 로션 — 12,360원 · 로켓배송 · 순위 1
    링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-113-051d9c49d2040dfe&pt=0&slot=1
-2. 에스트라 아토베리어365 크림 플러스 — 28,960원 · 로켓배송 · 순위 2
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8330725092&itemId=23021736099&vendorItemId=79923886105&traceid=V0-113-27817cae80fe9bc8&pt=0&slot=2
-3. 코멧 베이직 나무 순면 면봉 — 4,660원 · 로켓배송 · 순위 3
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7742021454&itemId=20831821410&vendorItemId=87899941732&traceid=V0-113-efb111596ac9a123&pt=0&slot=3
-4. 웰라쥬 리얼 히알루로닉 블루 앰플 — 18,600원 · 로켓배송 · 순위 4
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6146620481&itemId=21287117540&vendorItemId=79107118397&traceid=V0-113-891a61920c470cf5&pt=0&slot=4
-5. 케라시스 케라마이드 극손상 헤어트리트먼트 — 9,780원 · 로켓배송 · 순위 5
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6789548230&itemId=7680088915&vendorItemId=74970391620&traceid=V0-113-85a44be9cfccd894&pt=0&slot=5
-6. 도브 뷰티 크림 바 비누 — 5,140원 · 로켓배송 · 순위 6
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8059755411&itemId=27923704185&vendorItemId=90858864367&traceid=V0-113-95b0039747b18185&pt=0&slot=6
-7. 라운드랩 독도 토너 — 12,280원 · 로켓배송 · 순위 7
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1414809213&itemId=18355752168&vendorItemId=70445138100&traceid=V0-113-b614b749ecb961d1&pt=0&slot=7
-8. 고운발 명품 크림 — 5,000원 · 로켓배송 · 순위 8
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6429602575&itemId=12949443&vendorItemId=3019803096&traceid=V0-113-756cad25a4d6a763&pt=0&slot=8
-9. 닥터지 블랙 스네일 크림 듀오 — 22,800원 · 로켓배송 · 순위 9
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8633754180&itemId=17782673246&vendorItemId=86285370248&traceid=V0-113-8b215310feba58b7&pt=0&slot=9
-10. 도브 Miffy 뷰티너리싱 바디워시 — 6,500원 · 로켓배송 · 순위 10
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9392356527&itemId=28754397129&vendorItemId=95693214672&traceid=V0-113-befafc594ec5d8f8&pt=0&slot=10
-11. 도브 포밍 핸드워시 딥 모이스처 — 6,400원 · 로켓배송 · 순위 11
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6945258911&itemId=18036947987&vendorItemId=85191358457&traceid=V0-113-963b13d84d62961d&pt=0&slot=11
-12. 티스 딥 오프 클렌징 오일 — 7,950원 · 로켓배송 · 순위 12
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8209850103&itemId=19562632866&vendorItemId=3024513911&traceid=V0-113-f545739f75c9e969&pt=0&slot=12
-13. 퓨어덤 옴므 아쿠아 올인원 로션 — 12,750원 · 로켓배송 · 순위 13
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1496474939&itemId=24477321797&vendorItemId=91490798772&traceid=V0-113-8caf801c53bd1627&pt=0&slot=13
-14. 크리스마 더마랩 3코튼 엠보 화장솜 — 6,900원 · 로켓배송 · 순위 14
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9395735618&itemId=20839116861&vendorItemId=3809024389&traceid=V0-113-3b9ed592ff0f5cdb&pt=0&slot=14
-15. 세타필 모이스춰라이징 크림 — 17,450원 · 로켓배송 · 순위 15
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9303936790&itemId=14017346930&vendorItemId=80519514869&traceid=V0-113-5ab312a2120cbdec&pt=0&slot=15
-16. 바세린 프로텍팅 젤리 멀티밤 — 3,020원 · 로켓배송 · 순위 16
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4310015590&itemId=17971781079&vendorItemId=95536669964&traceid=V0-113-5ac31782b55c4140&pt=0&slot=16
-17. 더마팩토리 나이아신아마이드 20% 세럼 — 10,300원 · 로켓배송 · 순위 17
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7166913299&itemId=19504204117&vendorItemId=86613261356&traceid=V0-113-e4f03a3b0cb9469b&pt=0&slot=17
-18. 미쟝센 쉽고 빠른 거품 염색 새치전용 — 10,900원 · 로켓배송 · 순위 18
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8582731683&itemId=24011018307&vendorItemId=88389989737&traceid=V0-113-3678d522fc6848e8&pt=0&slot=18
-19. 도브 센서티브 모이스처라이징 크림 뷰티 바 — 22,630원 · 판매자 배송 · 순위 19
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8207856682&itemId=26907389236&vendorItemId=91727617651&traceid=V0-113-0cdf8a0b818f8f7b&pt=0&slot=19
-20. 폰즈 클리어 훼이스 스파 립 앤 아이 메이크업 리무버 — 5,450원 · 로켓배송 · 순위 21
-   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=106265&itemId=205447&vendorItemId=3000138986&traceid=V0-113-e573ae7bb530e5de&pt=0&slot=21
-… 외 16개는 카테고리 페이지에서 확인
+2. 센카 퍼펙트 휩 페이셜 워시 FA 클렌징폼 — 10,950원 · 로켓배송 · 순위 2
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9304097034&itemId=29101711366&vendorItemId=95084835947&traceid=V0-113-7988ca7b97c17c99&pt=0&slot=2
+3. 에스트라 아토베리어365 크림 플러스 — 28,960원 · 로켓배송 · 순위 3
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8330725092&itemId=23021736099&vendorItemId=79923886105&traceid=V0-113-27817cae80fe9bc8&pt=0&slot=3
+4. 코멧 베이직 나무 순면 면봉 — 4,660원 · 로켓배송 · 순위 4
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7742021454&itemId=20831821410&vendorItemId=87899941732&traceid=V0-113-efb111596ac9a123&pt=0&slot=4
+5. 웰라쥬 리얼 히알루로닉 블루 앰플 — 18,600원 · 로켓배송 · 순위 5
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6146620481&itemId=21287117540&vendorItemId=79107118397&traceid=V0-113-891a61920c470cf5&pt=0&slot=5
+6. 온더바디 코튼풋 발을 씻자 풋샴푸 레몬민트향 — 6,450원 · 로켓배송 · 순위 6
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8988525857&itemId=28415006589&vendorItemId=92337449603&traceid=V0-113-bff9991f02bf42f0&pt=0&slot=6
+7. 도브 뷰티 크림 바 비누 — 5,140원 · 로켓배송 · 순위 7
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8059755411&itemId=27923704185&vendorItemId=90858864367&traceid=V0-113-95b0039747b18185&pt=0&slot=7
+8. 라운드랩 독도 토너 — 12,280원 · 로켓배송 · 순위 8
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1414809213&itemId=18355752168&vendorItemId=70445138100&traceid=V0-113-b614b749ecb961d1&pt=0&slot=8
+9. 고운발 명품 크림 — 5,000원 · 로켓배송 · 순위 9
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6429602575&itemId=12949443&vendorItemId=3019803096&traceid=V0-113-756cad25a4d6a763&pt=0&slot=9
+10. 크리스마 더마랩 3코튼 엠보 화장솜 — 6,900원 · 로켓배송 · 순위 10
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9395735618&itemId=20839116861&vendorItemId=3809024389&traceid=V0-113-3b9ed592ff0f5cdb&pt=0&slot=10
+11. 세타필 모이스춰라이징 크림 — 17,450원 · 로켓배송 · 순위 11
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9303936790&itemId=14017346930&vendorItemId=80519514869&traceid=V0-113-5ab312a2120cbdec&pt=0&slot=11
+12. 더마팩토리 나이아신아마이드 20% 세럼 — 10,300원 · 로켓배송 · 순위 12
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7166913299&itemId=19504204117&vendorItemId=86613261356&traceid=V0-113-e4f03a3b0cb9469b&pt=0&slot=12
+13. 폰즈 클리어 훼이스 스파 립 앤 아이 메이크업 리무버 — 5,450원 · 로켓배송 · 순위 13
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=106265&itemId=205447&vendorItemId=3000138986&traceid=V0-113-e573ae7bb530e5de&pt=0&slot=13
+14. 비플레인 녹두 약산성 클렌징폼 120ml + 80ml 기획세트 — 19,300원 · 로켓배송 · 순위 14
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9088017324&itemId=26562586931&vendorItemId=93536263262&traceid=V0-113-e8d8b98de89d42a2&pt=0&slot=14
+15. 바세린 프로텍팅 젤리 멀티밤 — 4,840원 · 로켓배송 · 순위 15
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4310015590&itemId=27252916531&vendorItemId=92870397476&traceid=V0-113-5ac31782b55c4140&pt=0&slot=15
+16. 온더바디 코튼풋 발을씻자 풋샴푸 레몬민트향 — 9,480원 · 로켓배송 · 순위 16
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=116651697&itemId=19325071407&vendorItemId=88458022003&traceid=V0-113-634b1d3d20ea63f9&pt=0&slot=16
+17. 이니스프리 화산송이 모공 바하 클렌징 폼 — 5,880원 · 로켓배송 · 순위 17
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8209844068&itemId=17990592306&vendorItemId=87121069249&traceid=V0-113-2984a05f4a40116c&pt=0&slot=17
+18. 일리윤 세라마이드 아토 대용량 바디로션 — 22,120원 · 로켓배송 · 순위 18
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9039379842&itemId=26848970374&vendorItemId=94075152010&traceid=V0-113-f0de6cc045f18ac6&pt=0&slot=18
+19. 피지오겔 데일리 모이스쳐 테라피 페이셜 크림 — 21,880원 · 로켓배송 · 순위 19
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6492007298&itemId=14692254&vendorItemId=3002041112&traceid=V0-113-eb2821742fa4b493&pt=0&slot=19
+20. 에스트라 아토베리어 365 크림 미스트 — 14,490원 · 로켓배송 · 순위 20
+   링크: https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4352455743&itemId=18537172463&vendorItemId=80007190663&traceid=V0-113-14131e23008b40cd&pt=0&slot=20
+… 외 18개는 카테고리 페이지에서 확인
 
 ## 자주 묻는 질문
 Q: 오늘 가장 저렴한 특가는 무엇인가요?
