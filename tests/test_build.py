@@ -134,7 +134,7 @@ class TestSignature(unittest.TestCase):
 
 class TestCollect(ServerTestCase):
     def test_collects_categories_and_dedupes(self):
-        products, errors = fb.collect_products(
+        products, errors, slots = fb.collect_products(
             ACCESS_KEY, SECRET_KEY, api_base=self.base_url, sleep_seconds=0
         )
         self.assertEqual(errors, [])
@@ -158,7 +158,7 @@ class TestCollect(ServerTestCase):
 
     def test_one_category_failure_is_reported_not_fatal(self):
         MockHandler.failing = {1012}
-        products, errors = fb.collect_products(
+        products, errors, slots = fb.collect_products(
             ACCESS_KEY, SECRET_KEY, api_base=self.base_url, sleep_seconds=0
         )
         self.assertTrue(products, "실패한 카테고리 외 상품은 계속 모여야 한다")
@@ -168,7 +168,7 @@ class TestCollect(ServerTestCase):
     def test_all_categories_failing_returns_empty(self):
         MockHandler.failing = {int(c["id"]) for c in fb.CATEGORIES if c["kind"] == "best"}
         # 골드박스까지 실패시키면 대체 검색도 실패해야 한다
-        products, errors = fb.collect_products(
+        products, errors, slots = fb.collect_products(
             ACCESS_KEY, SECRET_KEY, api_base=self.base_url, sleep_seconds=0
         )
         # 골드박스는 성공 응답(모의 서버)이라 상품이 남는다
@@ -178,7 +178,7 @@ class TestCollect(ServerTestCase):
 
 class TestBuild(unittest.TestCase):
     def test_sample_build_writes_page_with_disclosure(self):
-        doc = fb.build_doc(fb.sample_doc(), "sample")
+        doc = fb.build_doc(fb.sample_doc(), fb.sample_slots(), "sample")
         with TemporaryDirectory() as tmp:
             out = fb.write_site(doc, Path(tmp))
             html = (out / "index.html").read_text(encoding="utf-8")
@@ -210,7 +210,7 @@ class TestBuild(unittest.TestCase):
                 goldbox_item(9999, "테스트 상품", 15600), fb.CATEGORIES[0], is_goldbox=True
             )
         ]
-        doc = fb.build_doc(products, "api")
+        doc = fb.build_doc(products, fb.sample_slots()[:1], "api")
         with TemporaryDirectory() as tmp:
             out = fb.write_site(doc, Path(tmp))
             html = (out / "index.html").read_text(encoding="utf-8")

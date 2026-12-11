@@ -44,9 +44,11 @@ DEFAULT_SITE_URL = "https://zbvlxmao-coder.github.io/daily-best-pick"
 
 DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 
-# 수집 대상: 골드박스(오늘의 특가) + 주요 카테고리 베스트.
-# API 호출 수를 아껴야 하므로(계정당 시간당 호출 제한) 기본 6개만 돈다.
-# 카테고리 ID는 쿠팡 파트너스 오픈 API 문서 기준.
+# 수집 슬롯: 골드박스(오늘의 특가) + 주요 카테고리 베스트.
+# API 호출 수를 아껴야 하므로(계정당 호출 제한) 기본 6개만 돈다.
+# 카테고리 ID는 쿠팡 파트너스 문서의 표와 실제 응답이 달라서, 실제 응답으로 확인한
+# ID를 쓴다(2026-12 확인: 1015=생활용품, 1010=뷰티, 1012=로켓프레시, 1013=주방용품,
+# 1016=가전디지털, 1029=반려동물). 문서상 '1014 생활용품'은 지금은 출산/유아 상품이 온다.
 CATEGORIES = [
     {
         "id": "goldbox",
@@ -56,7 +58,7 @@ CATEGORIES = [
         "kind": "goldbox",
     },
     {
-        "id": "1014",
+        "id": "1015",
         "name": "생활용품",
         "desc": "휴지·세제·욕실용품 등 매일 쓰는 필수템",
         "emoji": "🧺",
@@ -84,18 +86,112 @@ CATEGORIES = [
         "kind": "best",
     },
     {
-        "id": "1024",
-        "name": "헬스·건강식품",
-        "desc": "운동·재활 용품과 건강기능식품",
-        "emoji": "🏋️",
+        "id": "1010",
+        "name": "뷰티",
+        "desc": "스킨케어·메이크업 인기 상품",
+        "emoji": "💄",
         "kind": "best",
     },
 ]
 
-# 카테고리 코드 참고(필요할 때 CATEGORIES에 추가)
-# 1001 여성패션 / 1002 남성패션 / 1010 뷰티 / 1011 출산·유아동 / 1015 홈인테리어
-# 1017 스포츠·레저 / 1018 자동차용품 / 1019 도서·음반 / 1020 완구·취미
-# 1021 문구·오피스 / 1029 반려동물용품 / 1030 유아동패션
+# 카테고리 코드 참고(실제 응답으로 확인한 것)
+# 1010 뷰티 / 1011 출산·유아 / 1012 로켓프레시(신선) / 1013 주방용품 / 1014 출산·유아
+# 1015 생활용품 / 1016 가전디지털 / 1017 생활용품(핫팩 등) / 1021 문구·사무용품
+# 1024 로켓프레시 / 1029 반려·애완용품 / 1001 패션잡화
+# 다른 카테고리를 넣으려면 CATEGORIES에 추가하고 호출 수를 함께 조정한다.
+
+
+# 화면 라벨: 카테고리 ID는 쿠팡 파트너스 문서 기준이지만, best 목록에 담기는 상품의 분류
+# (categoryName)가 문서와 다를 때가 있어(예: 1014에 출산/유아 상품) 화면에는 API가 알려준
+# 분류명을 그대로 쓴다. 잘못된 이름을 붙이는 것보다 실제 분류로 보여 주는 편이 낫다.
+CATEGORY_EMOJI = {
+    "골드박스": "⚡",
+    "생활용품": "🧺",
+    "가전디지털": "💻",
+    "식품": "🛒",
+    "주방용품": "🍳",
+    "헬스/건강식품": "💊",
+    "헬스·건강식품": "🏋️",
+    "로켓프레시": "🥬",
+    "신선식품": "🥬",
+    "출산/유아": "👶",
+    "출산/유아동": "👶",
+    "뷰티": "💄",
+    "스포츠/레저": "🏋️",
+    "홈인테리어": "🛋️",
+    "패션의류": "👕",
+    "여성패션": "👗",
+    "남성패션": "👔",
+    "반려동물용품": "🐾",
+    "자동차용품": "🚗",
+    "문구/오피스": "✏️",
+    "완구/취미": "🧸",
+}
+CATEGORY_DESC = {
+    "골드박스": "쿠팡이 매일 아침 고르는 오늘의 특가",
+    "생활용품": "휴지·세제·욕실용품 등 매일 쓰는 필수템",
+    "가전디지털": "가전·노트북·모바일 액세서리 인기 상품",
+    "식품": "생수·간식·커피 등 장바구니 단골",
+    "주방용품": "조리도구·보관용기·식기 베스트",
+    "로켓프레시": "신선식품·간편식 로켓프레시 인기 상품",
+    "출산/유아": "육아 필수품과 아기용품 베스트",
+    "헬스/건강식품": "운동·재활 용품과 건강기능식품",
+    "뷰티": "스킨케어·메이크업 인기 상품",
+    "홈인테리어": "침구·수납·인테리어 소품",
+    "스포츠/레저": "운동·캠핑·레저 용품",
+    "반려동물용품": "사료·간식·용품 베스트",
+}
+
+
+def dominant_category(items: list[dict]) -> str:
+    """한 슬롯에 모인 상품들의 대표 분류명(최빈값)."""
+    counts: dict[str, int] = {}
+    for item in items:
+        name = (item.get("api_category") or "").strip()
+        if name:
+            counts[name] = counts.get(name, 0) + 1
+    if not counts:
+        return ""
+    return max(counts.items(), key=lambda pair: (pair[1], pair[0]))[0]
+
+
+def make_slot(category: dict, items: list[dict] | None = None) -> dict:
+    """수집 슬롯 → 화면에 쓸 카테고리 정보(이름·이모지·설명)."""
+    slot = dict(category)
+    name = category["name"]
+    if category.get("kind") != "goldbox" and items:
+        dominant = dominant_category(items)
+        if dominant and dominant != name:
+            slot["configured_name"] = name
+            name = dominant
+    slot["name"] = name
+    slot["emoji"] = CATEGORY_EMOJI.get(name) or category.get("emoji") or "🛍️"
+    slot["desc"] = CATEGORY_DESC.get(name) or f"{name} 인기 상품 모음"
+    return slot
+
+
+def merge_duplicate_slots(products: list[dict], slots: list[dict]) -> tuple[list[dict], list[dict]]:
+    """같은 분류명으로 모인 슬롯을 하나로 합치고 상품의 category_id를 맞춘다.
+
+    카테고리 ID가 달라도 상품 분류가 같으면(예: 두 슬롯 모두 로켓프레시) 탭이
+    중복되므로 하나로 모은다.
+    """
+    merged: list[dict] = []
+    by_name: dict[str, dict] = {}
+    for slot in slots:
+        existing = by_name.get(slot["name"])
+        if existing is not None:
+            existing["merged_ids"].append(slot["id"])
+            continue
+        slot = dict(slot)
+        slot["merged_ids"] = [slot["id"]]
+        by_name[slot["name"]] = slot
+        merged.append(slot)
+
+    id_map = {old_id: slot["id"] for slot in merged for old_id in slot["merged_ids"]}
+    for item in products:
+        item["category_id"] = id_map.get(item["category_id"], item["category_id"])
+    return products, merged
 
 
 class CoupangAPIError(RuntimeError):
@@ -321,6 +417,7 @@ def normalize_product(raw: dict, category: dict, is_goldbox: bool = False) -> di
         "is_free_shipping": bool(raw.get("isFreeShipping")),
         "category_id": category["id"],
         "category_name": category["name"],
+        "api_category": clean_text(raw.get("categoryName")),
         "rank": rank,
         "is_goldbox": is_goldbox,
         "is_affiliate": "link.coupang.com" in url or "coupa.ng" in url,
@@ -331,6 +428,10 @@ def load_sample(root: Path = ROOT) -> dict:
     path = root / "data" / "sample_products.json"
     with path.open(encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def sample_slots() -> list[dict]:
+    return [make_slot(category) for category in CATEGORIES]
 
 
 def sample_doc(root: Path = ROOT) -> list[dict]:
@@ -355,10 +456,11 @@ def sample_doc(root: Path = ROOT) -> list[dict]:
 
 def collect_products(access_key: str, secret_key: str, sub_id: str = "",
                      api_base: str = API_BASE_DEFAULT, limit: int = 40,
-                     sleep_seconds: float = 1.2, log=print) -> tuple[list[dict], list[str]]:
-    """카테고리별로 모아서 중복 제거한 상품 목록과 오류 목록."""
+                     sleep_seconds: float = 1.2, log=print) -> tuple[list[dict], list[str], list[dict]]:
+    """카테고리별로 모아서 중복 제거한 상품 목록, 오류 목록, 화면용 슬롯 목록."""
     products: list[dict] = []
     errors: list[str] = []
+    slots: list[dict] = []
     seen: set[str] = set()
 
     for index, category in enumerate(CATEGORIES):
@@ -389,7 +491,7 @@ def collect_products(access_key: str, secret_key: str, sub_id: str = "",
                 log(f"  ✗ {label} 실패: {exc}")
                 raw_items = []
 
-        added = 0
+        added_items: list[dict] = []
         for raw in raw_items:
             item = normalize_product(raw, category, is_goldbox=category["kind"] == "goldbox")
             if not item or item["id"] in seen:
@@ -398,15 +500,22 @@ def collect_products(access_key: str, secret_key: str, sub_id: str = "",
             if category.get("note"):
                 item["is_goldbox"] = False
             seen.add(item["id"])
-            item["category_name"] = category["name"]
+            added_items.append(item)
+
+        slot = make_slot(category, added_items)
+        if category.get("note"):
+            slot["note"] = category["note"]
+        for item in added_items:
+            item["category_name"] = slot["name"]
             products.append(item)
-            added += 1
-        log(f"  · {label}: {added}개")
+        slots.append(slot)
+        log(f"  · {slot['name']}: {len(added_items)}개")
 
         if index < len(CATEGORIES) - 1 and sleep_seconds:
             time.sleep(sleep_seconds)
 
-    return products, errors
+    products, slots = merge_duplicate_slots(products, slots)
+    return products, errors, slots
 
 
 # ---------------------------------------------------------------------------
@@ -423,8 +532,7 @@ def won(amount) -> str:
 
 
 def product_card(item: dict) -> str:
-    category = next((c for c in CATEGORIES if c["id"] == item["category_id"]), None)
-    emoji = category["emoji"] if category else "🛍️"
+    emoji = CATEGORY_EMOJI.get(item["category_name"], "🛍️")
     name = item["name"]
     url = item["url"]
     rel = ' rel="nofollow sponsored noopener"' if item["is_affiliate"] else ' rel="noopener"'
@@ -480,12 +588,12 @@ def product_card(item: dict) -> str:
       </article>"""
 
 
-def render_tabs(counts: dict, total: int) -> str:
+def render_tabs(slots: list[dict], counts: dict, total: int) -> str:
     tabs = [
         f'<button class="tab is-active" type="button" role="tab" aria-selected="true" '
         f'data-cat="all">전체 <span class="tab-count">{total}</span></button>'
     ]
-    for category in CATEGORIES:
+    for category in slots:
         count = counts.get(category["id"], 0)
         if not count:
             continue
@@ -503,6 +611,9 @@ def render_sections(groups: list[tuple[dict, list[dict]]]) -> str:
         if not items:
             continue
         cards = "\n".join(product_card(item) for item in items)
+        desc = category["desc"]
+        if category.get("note"):
+            desc = f'{desc} · {category["note"]}'
         collapsed = " is-collapsed" if len(items) > 24 else ""
         more = (
             f'<button class="more" type="button" data-more="{esc(category["id"])}">'
@@ -514,7 +625,7 @@ def render_sections(groups: list[tuple[dict, list[dict]]]) -> str:
             f"""    <section class="cat" id="cat-{esc(category["id"])}" data-cat="{esc(category["id"])}">
       <header class="cat-head">
         <h2>{category["emoji"]} {esc(category["name"])} <span class="cat-count">{len(items)}</span></h2>
-        <p>{esc(category["desc"])}</p>
+        <p>{esc(desc)}</p>
       </header>
       <div class="grid{collapsed}">
 {cards}
@@ -528,10 +639,10 @@ def render_sections(groups: list[tuple[dict, list[dict]]]) -> str:
 def render_page(doc: dict) -> str:
     template = (ROOT / "templates" / "index.html").read_text(encoding="utf-8")
     groups = [
-        (category, [p for p in doc["products"] if p["category_id"] == category["id"]])
-        for category in CATEGORIES
+        (slot, [p for p in doc["products"] if p["category_id"] == slot["id"]])
+        for slot in doc["slots"]
     ]
-    counts = {category["id"]: len(items) for category, items in groups}
+    counts = {slot["id"]: len(items) for slot, items in groups}
     total = len(doc["products"])
 
     if doc["source"] == "sample":
@@ -592,7 +703,7 @@ def render_page(doc: dict) -> str:
         "{{JSON_LD}}": json_ld,
         "{{BANNER}}": banner,
         "{{STATS}}": stats,
-        "{{TABS}}": render_tabs(counts, total),
+        "{{TABS}}": render_tabs(doc["slots"], counts, total),
         "{{SECTIONS}}": render_sections(groups),
         "{{ERROR_NOTE}}": error_note,
         "{{UPDATED}}": esc(doc["updated_label"]),
@@ -608,15 +719,16 @@ def render_page(doc: dict) -> str:
     return page
 
 
-def build_doc(products: list[dict], source: str, errors: list[str] | None = None,
+def build_doc(products: list[dict], slots: list[dict], source: str, errors: list[str] | None = None,
               site_url: str = DEFAULT_SITE_URL, sub_id: str = "") -> dict:
     now = datetime.now(KST)
     return {
         "title": "데일리 베스트 픽",
         "page_title": "데일리 베스트 픽 — 매일 아침·저녁 쿠팡 특가·베스트 모음",
-        "description": "생활용품·가전디지털·식품·주방용품·헬스 건강식품, 쿠팡 골드박스 오늘의 특가까지 "
-        "매일 오전 8시·오후 6시에 자동으로 갱신되는 최저가 모음.",
+        "description": "생활·가전·식품·주방 등 카테고리 베스트와 쿠팡 골드박스 오늘의 특가를 "
+        "매일 오전 8시·오후 6시에 자동으로 갱신하는 최저가 모음.",
         "source": source,
+        "slots": slots,
         "generated_at": now.isoformat(timespec="seconds"),
         "updated_label": now.strftime("%Y년 %m월 %d일 %H:%M"),
         "updated_time": now.strftime("%H:%M"),
@@ -673,7 +785,7 @@ def summary_markdown(doc: dict) -> str:
         "",
         f"- 상품 **{len(doc['products']):,}개**, 갱신 {doc['updated_label']} (KST)",
     ]
-    for category in CATEGORIES:
+    for category in doc["slots"]:
         count = len([p for p in doc["products"] if p["category_id"] == category["id"]])
         lines.append(f"- {category['name']}: {count}개")
     if doc["errors"]:
@@ -705,7 +817,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if access_key and secret_key and not args.force_sample:
         print("쿠팡 파트너스 API로 상품을 수집합니다…")
-        products, errors = collect_products(
+        products, errors, slots = collect_products(
             access_key, secret_key, sub_id, args.api_base,
             limit=max(1, min(args.limit, 100)), sleep_seconds=args.sleep,
         )
@@ -714,10 +826,11 @@ def main(argv: list[str] | None = None) -> int:
             for error in errors:
                 print(f"  - {error}", file=sys.stderr)
             return 1
-        doc = build_doc(products, "api", errors, args.site_url, sub_id)
+        doc = build_doc(products, slots, "api", errors, args.site_url, sub_id)
     else:
         print("API 키가 없어 미리보기(샘플) 데이터로 빌드합니다.")
-        doc = build_doc(sample_doc(), "sample", [], args.site_url, sub_id)
+        products, slots = merge_duplicate_slots(sample_doc(), sample_slots())
+        doc = build_doc(products, slots, "sample", [], args.site_url, sub_id)
 
     write_site(doc, out_dir)
     summary = summary_markdown(doc)
