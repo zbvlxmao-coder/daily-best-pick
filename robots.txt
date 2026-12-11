@@ -1,4 +1,59 @@
+# 데일리 베스트 픽 — 검색엔진과 AI 답변엔진 모두 허용
 User-agent: *
 Allow: /
 
+# 생성형 AI 크롤러 (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
 Sitemap: https://zbvlxmao-coder.github.io/daily-best-pick/sitemap.xml
+# AI용 사이트 요약: https://zbvlxmao-coder.github.io/daily-best-pick/llms.txt
+# AI용 전체 텍스트: https://zbvlxmao-coder.github.io/daily-best-pick/llms-full.txt

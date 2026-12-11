@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/category/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/category/goldbox/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.75</priority></url>
+  <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/category/living/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.75</priority></url>
+  <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/category/digital/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.75</priority></url>
+  <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.75</priority></url>
+  <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/category/kitchen/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.75</priority></url>
+  <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/category/beauty/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.75</priority></url>
   <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/posts/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-11/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
