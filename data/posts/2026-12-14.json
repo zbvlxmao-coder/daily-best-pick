@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
   "date_label": "2026년 12월 14일 (월)",
-  "generated_at": "2026-12-14T08:05:20+09:00",
-  "updated_label": "2026년 12월 14일 08:05",
+  "generated_at": "2026-12-14T18:04:34+09:00",
+  "updated_label": "2026년 12월 14일 18:04",
   "source": "api",
   "site_url": "https://zbvlxmao-coder.github.io/daily-best-pick",
   "title": "12월 14일 쿠팡 특가 비교 — 생활용품·가전디지털·로켓프레시 등 가성비 TOP 8 | 데일리 베스트 픽",
@@ -29,7 +29,7 @@
       "name": "코멧 순백 3겹 라벤더 바닐라 롤화장지",
       "price": 11990,
       "original_price": null,
-      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/16410130977344-449f81df-4e44-485e-af90-dc92159e4165.jpg",
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/16410130977344-449f81df-4e44-485e-af90-dc92159e4165.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=261192458&itemId=816702952&vendorItemId=5077941266&traceid=V0-143-5875e3f7a89a609b&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -45,11 +45,11 @@
     },
     {
       "id": "6902113163",
-      "name": "르무통 메이트 발 편한 메리노울 운동화",
+      "name": "르무통 메이트 발 편한 메리노울 운동화 블랙",
       "price": 118100,
       "original_price": null,
-      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/8f2e/8d25d1e9d770c96d64ddd1d4e1c3f0e93b95f6fe84082d2a15d809a383d7.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6902113163&itemId=22416573013&vendorItemId=91605667512&traceid=V0-143-91d7f95e842a48ba&pt=0&slot=2",
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/59c7/bffae716e1de1c33c0f0a98f1fe0102caaa640a760c6be6efc4349d4be4e.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6902113163&itemId=16604123811&vendorItemId=83454344589&traceid=V0-143-91d7f95e842a48ba&pt=0&slot=2",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": true,
@@ -68,7 +68,7 @@
       "name": "[로켓프레시] 다향 훈제오리",
       "price": 12700,
       "original_price": null,
-      "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/42717724895218-dfac3d2c-5bbb-411f-9b0b-ac87a7cf9db1.jpg",
+      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/42717724895218-dfac3d2c-5bbb-411f-9b0b-ac87a7cf9db1.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8830227272&itemId=21054307139&vendorItemId=88116756327&traceid=V0-143-7af0d7379b84a803&pt=0&slot=3",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -87,7 +87,7 @@
       "name": "듀라셀 알카라인 AA 건전지",
       "price": 14800,
       "original_price": null,
-      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/943896774536058-084f28ad-2c21-4ee4-bcc0-e6912a06198e.jpg",
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/943896774536058-084f28ad-2c21-4ee4-bcc0-e6912a06198e.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-113-f0e7e0b4d5b695e9&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -103,9 +103,9 @@
     {
       "id": "9024163013",
       "name": "Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰",
-      "price": 287100,
+      "price": 293730,
       "original_price": null,
-      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
+      "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9024163013&itemId=26462308675&vendorItemId=93437588392&traceid=V0-113-848acafd9e852dbc&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -124,7 +124,7 @@
       "name": "신선한 대란",
       "price": 7680,
       "original_price": null,
-      "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/316d/6262fa64e13b4344cf33980399519eb5c7b2d25baac2bd9a33b7a5a7c762.jpg",
+      "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/316d/6262fa64e13b4344cf33980399519eb5c7b2d25baac2bd9a33b7a5a7c762.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7230779632&itemId=18347032018&vendorItemId=85491095723&traceid=V0-113-f5bb636e7db07a4a&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -138,22 +138,21 @@
       ]
     },
     {
-      "id": "9055230703",
-      "name": "스파클 종이컵 185ml",
-      "price": 9690,
+      "id": "7134558328",
+      "name": "크리넥스 안심 3겹 키친타올",
+      "price": 6820,
       "original_price": null,
-      "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/c815/52b21d2f0b1d4fcfecfe3eedaa33b1dd5f7d21f1125330caa0aa6d8e77c3.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9055230703&itemId=26580293242&vendorItemId=93553714655&traceid=V0-113-67eb8b5a2831964c&pt=0&slot=1",
-      "is_rocket": false,
-      "is_free_shipping": true,
+      "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/212202820595125-a3283e0c-7c03-4898-b6ae-731fc724862a.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7134558328&itemId=20247515510&vendorItemId=3158599929&traceid=V0-113-1640d8dc2891e05d&pt=0&slot=1",
+      "is_rocket": true,
+      "is_free_shipping": false,
       "is_goldbox": false,
       "is_affiliate": true,
       "category_name": "주방용품",
       "rank": 1,
-      "reason": "주방용품 베스트 1위 · 1만 원 이하",
+      "reason": "주방용품 베스트 1위 · 1만 원 이하 · 로켓배송",
       "checks": [
-        "판매자 배송 상품입니다. 배송비와 도착 예정일을 확인하세요.",
-        "무료배송 표기 상품입니다. 결제 단계에서 배송비를 한 번 더 확인하세요."
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
       ]
     },
     {
@@ -161,7 +160,7 @@
       "name": "세타필 모이스춰라이징 로션",
       "price": 11740,
       "original_price": null,
-      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-113-051d9c49d2040dfe&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -179,9 +178,9 @@
   "stats": {
     "count": 8,
     "categories": 6,
-    "rocket": 7,
-    "min_price": 7680,
-    "max_price": 287100,
-    "total_price": 473800
+    "rocket": 8,
+    "min_price": 6820,
+    "max_price": 293730,
+    "total_price": 477560
   }
 }
