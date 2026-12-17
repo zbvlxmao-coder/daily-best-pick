@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
   "date_label": "2026년 12월 17일 (목)",
-  "generated_at": "2026-12-17T08:10:03+09:00",
-  "updated_label": "2026년 12월 17일 08:10",
+  "generated_at": "2026-12-17T18:08:27+09:00",
+  "updated_label": "2026년 12월 17일 18:08",
   "source": "api",
   "site_url": "https://zbvlxmao-coder.github.io/daily-best-pick",
   "title": "12월 17일 쿠팡 특가 비교 — 생활용품·가전디지털·로켓프레시 등 가성비 TOP 8 | 데일리 베스트 픽",
   "description": "2026년 12월 17일 (목) 기준 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트에서 고른 특가 8개를 가격·로켓배송·카테고리별로 비교했습니다. 상품별 가성비 체크포인트와 쿠팡 링크를 한 페이지에 정리했습니다.",
   "headline": "12월 17일, 오늘 사면 좋은 특가 8선",
-  "lede": "쿠팡 파트너스 오픈 API로 수집한 상품 203개 가운데, 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트 상위 상품을 골라 8개를 추렸습니다. 가격과 배송 조건은 수집 시점 기준이며, 아래 비교표에서 한눈에 확인할 수 있습니다.",
+  "lede": "쿠팡 파트너스 오픈 API로 수집한 상품 205개 가운데, 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트 상위 상품을 골라 8개를 추렸습니다. 가격과 배송 조건은 수집 시점 기준이며, 아래 비교표에서 한눈에 확인할 수 있습니다.",
   "categories": [
     "골드박스",
     "생활용품",
@@ -29,7 +29,7 @@
       "name": "뉴케어 올프로틴 고소한맛",
       "price": 40770,
       "original_price": null,
-      "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
+      "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8391180879&itemId=24963749598&vendorItemId=91994723799&traceid=V0-143-448691e2b5dbc33a&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -49,7 +49,7 @@
       "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
       "price": 28900,
       "original_price": null,
-      "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/213106184456189-3078eb08-02fd-42a5-b9d2-5d00d03628c8.jpg",
+      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/213106184456189-3078eb08-02fd-42a5-b9d2-5d00d03628c8.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9150828084&itemId=29309177007&vendorItemId=70964612125&traceid=V0-143-f97adfce32a80899&pt=0&slot=2",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -68,7 +68,7 @@
       "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 일반용 액체세제 리필",
       "price": 19900,
       "original_price": null,
-      "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/189aef0f-57fa-4e77-a011-7153b28a28f4828987507822547713.png",
+      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/189aef0f-57fa-4e77-a011-7153b28a28f4828987507822547713.png",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9740284811&itemId=28006565589&vendorItemId=94963996425&traceid=V0-143-46e497a24d1c357e&pt=0&slot=3",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -83,40 +83,39 @@
       ]
     },
     {
-      "id": "130164876",
-      "name": "듀라셀 알카라인 AA 건전지",
-      "price": 14800,
+      "id": "6671696651",
+      "name": "코멧 53 μm 경포장용 박스 테이프 48 mm*40 m",
+      "price": 3360,
       "original_price": null,
-      "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/943896774536058-084f28ad-2c21-4ee4-bcc0-e6912a06198e.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-113-f0e7e0b4d5b695e9&pt=0&slot=1",
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1149028466891514-9591f176-d46d-4c56-bd24-0312f36952fa.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6671696651&itemId=15352091516&vendorItemId=82572322173&traceid=V0-113-ae61bb9a51cbb7cc&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": false,
       "is_affiliate": true,
       "category_name": "생활용품",
       "rank": 1,
-      "reason": "생활용품 베스트 1위 · 1만 원대 · 로켓배송",
+      "reason": "생활용품 베스트 1위 · 5천 원 이하 초저가 · 로켓배송",
       "checks": [
         "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
       ]
     },
     {
-      "id": "9024163013",
-      "name": "Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰",
-      "price": 291500,
+      "id": "9344838202",
+      "name": "신지모루 C to C PD 고속충전 케이블 60W",
+      "price": 6900,
       "original_price": null,
-      "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9024163013&itemId=26462308675&vendorItemId=93437588392&traceid=V0-113-848acafd9e852dbc&pt=0&slot=1",
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/125088100331489-9c389a4c-9d3a-47ea-b93c-b71fd55253a5.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9344838202&itemId=13761827932&vendorItemId=81012487257&traceid=V0-113-0a9564caf484529f&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": false,
       "is_affiliate": true,
       "category_name": "가전디지털",
       "rank": 1,
-      "reason": "가전디지털 베스트 1위 · 10만 원 이상 · 로켓배송",
+      "reason": "가전디지털 베스트 1위 · 1만 원 이하 · 로켓배송",
       "checks": [
-        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요.",
-        "3만 원 이상 상품이라 옵션·구성품·보증 조건을 함께 비교해 보세요."
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
       ]
     },
     {
@@ -124,7 +123,7 @@
       "name": "설향 딸기 대과",
       "price": 9240,
       "original_price": null,
-      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/63269731477129-2102c7f3-df7d-4026-a5d1-59bbdfc6bd78.jpg",
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/63269731477129-2102c7f3-df7d-4026-a5d1-59bbdfc6bd78.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7708594893&itemId=20657657272&vendorItemId=79445011579&traceid=V0-113-84dc2a4dbabb1dc9&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -142,15 +141,15 @@
       "name": "코멧 종이컵 185ml",
       "price": 9990,
       "original_price": null,
-      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/106545446780646-e6e0211c-4dd6-4fae-9f44-db0044ed1275.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8194763460&itemId=29043163797&vendorItemId=95970214257&traceid=V0-113-850ad507c68daf96&pt=0&slot=2",
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/106545446780646-e6e0211c-4dd6-4fae-9f44-db0044ed1275.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8194763460&itemId=29043163797&vendorItemId=95970214257&traceid=V0-113-850ad507c68daf96&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": false,
       "is_affiliate": true,
       "category_name": "주방용품",
-      "rank": 2,
-      "reason": "주방용품 베스트 2위 · 1만 원 이하 · 로켓배송",
+      "rank": 1,
+      "reason": "주방용품 베스트 1위 · 1만 원 이하 · 로켓배송",
       "checks": [
         "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
       ]
@@ -160,7 +159,7 @@
       "name": "세타필 모이스춰라이징 로션",
       "price": 11150,
       "original_price": null,
-      "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
+      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-113-051d9c49d2040dfe&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -174,13 +173,13 @@
       ]
     }
   ],
-  "total_products": 203,
+  "total_products": 205,
   "stats": {
     "count": 8,
     "categories": 6,
     "rocket": 8,
-    "min_price": 9240,
-    "max_price": 291500,
-    "total_price": 426250
+    "min_price": 3360,
+    "max_price": 40770,
+    "total_price": 130210
   }
 }
