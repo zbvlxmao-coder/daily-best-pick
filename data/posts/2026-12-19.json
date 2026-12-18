@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-19",
+  "date_label": "2026년 12월 19일 (토)",
+  "generated_at": "2026-12-19T08:04:55+09:00",
+  "updated_label": "2026년 12월 19일 08:04",
+  "source": "api",
+  "site_url": "https://zbvlxmao-coder.github.io/daily-best-pick",
+  "title": "12월 19일 쿠팡 특가 비교 — 생활용품·가전디지털·로켓프레시 등 가성비 TOP 8 | 데일리 베스트 픽",
+  "description": "2026년 12월 19일 (토) 기준 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트에서 고른 특가 8개를 가격·로켓배송·카테고리별로 비교했습니다. 상품별 가성비 체크포인트와 쿠팡 링크를 한 페이지에 정리했습니다.",
+  "headline": "12월 19일, 오늘 사면 좋은 특가 8선",
+  "lede": "쿠팡 파트너스 오픈 API로 수집한 상품 210개 가운데, 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트 상위 상품을 골라 8개를 추렸습니다. 가격과 배송 조건은 수집 시점 기준이며, 아래 비교표에서 한눈에 확인할 수 있습니다.",
+  "categories": [
+    "골드박스",
+    "생활용품",
+    "가전디지털",
+    "로켓프레시",
+    "주방용품",
+    "뷰티"
+  ],
+  "criteria": [
+    "골드박스(오늘의 특가)에 오른 상품을 먼저 봤습니다.",
+    "카테고리 베스트는 순위가 높은 상품을 하나씩 골라 담았습니다.",
+    "가격대와 로켓배송 여부를 함께 적어, 같은 값이면 배송이 빠른 쪽을 고르기 쉽게 했습니다.",
+    "후기 점수·판매량은 상품 API 응답에 없어 순위에 반영하지 않았습니다."
+  ],
+  "picks": [
+    {
+      "id": "328677319",
+      "name": "쿠팡 베이직 천연펄프 3겹 롤 화장지",
+      "price": 11890,
+      "original_price": null,
+      "image": "https://t4c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/515679525385799-751eee87-4f8c-4bcc-9784-4e2403f5c115.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=328677319&itemId=1051091399&vendorItemId=5517808550&traceid=V0-143-580cc5149a5b3679&pt=0&slot=1",
+      "is_rocket": true,
+      "is_free_shipping": false,
+      "is_goldbox": true,
+      "is_affiliate": true,
+      "category_name": "골드박스",
+      "rank": 1,
+      "reason": "오늘의 골드박스 특가 · 1만 원대 · 로켓배송",
+      "checks": [
+        "골드박스 특가는 수량·기간이 한정될 수 있어 재고와 마감 시간을 확인하세요.",
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
+      ]
+    },
+    {
+      "id": "9517837745",
+      "name": "매일두유 99.9 서리태",
+      "price": 16560,
+      "original_price": null,
+      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/372004234278260-b3618843-c949-4f19-aea9-7964af03adda.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9517837745&itemId=28369947512&vendorItemId=95322345846&traceid=V0-143-eeae57216ff555e3&pt=0&slot=2",
+      "is_rocket": true,
+      "is_free_shipping": false,
+      "is_goldbox": true,
+      "is_affiliate": true,
+      "category_name": "골드박스",
+      "rank": 2,
+      "reason": "오늘의 골드박스 특가 · 1만 원대 · 로켓배송",
+      "checks": [
+        "골드박스 특가는 수량·기간이 한정될 수 있어 재고와 마감 시간을 확인하세요.",
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
+      ]
+    },
+    {
+      "id": "10000010793428",
+      "name": "★WEST패밀리(취사/스탠다드/침대)",
+      "price": 448000,
+      "original_price": null,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/travel_reactor/travelSeller/resort/A00020814/bad54b30-05cf-49b0-89da-87ba50c2149d.jpg",
+      "url": "https://link.coupang.com/re/AFFTDP?lptag=AF9314201&pageKey=10000010793428&vendorItemId=70000154452823&itemId=20002060419312&traceid=V0-143-02d44047a95725d1&pt=0&slot=3",
+      "is_rocket": false,
+      "is_free_shipping": false,
+      "is_goldbox": true,
+      "is_affiliate": true,
+      "category_name": "골드박스",
+      "rank": 3,
+      "reason": "오늘의 골드박스 특가 · 10만 원 이상",
+      "checks": [
+        "골드박스 특가는 수량·기간이 한정될 수 있어 재고와 마감 시간을 확인하세요.",
+        "판매자 배송 상품입니다. 배송비와 도착 예정일을 확인하세요.",
+        "3만 원 이상 상품이라 옵션·구성품·보증 조건을 함께 비교해 보세요."
+      ]
+    },
+    {
+      "id": "130164876",
+      "name": "듀라셀 알카라인 AA 건전지",
+      "price": 14800,
+      "original_price": null,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/943896774536058-084f28ad-2c21-4ee4-bcc0-e6912a06198e.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-113-f0e7e0b4d5b695e9&pt=0&slot=1",
+      "is_rocket": true,
+      "is_free_shipping": false,
+      "is_goldbox": false,
+      "is_affiliate": true,
+      "category_name": "생활용품",
+      "rank": 1,
+      "reason": "생활용품 베스트 1위 · 1만 원대 · 로켓배송",
+      "checks": [
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
+      ]
+    },
+    {
+      "id": "9024163013",
+      "name": "Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰",
+      "price": 311380,
+      "original_price": null,
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9024163013&itemId=26462308675&vendorItemId=93437588392&traceid=V0-113-848acafd9e852dbc&pt=0&slot=1",
+      "is_rocket": true,
+      "is_free_shipping": false,
+      "is_goldbox": false,
+      "is_affiliate": true,
+      "category_name": "가전디지털",
+      "rank": 1,
+      "reason": "가전디지털 베스트 1위 · 10만 원 이상 · 로켓배송",
+      "checks": [
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요.",
+        "3만 원 이상 상품이라 옵션·구성품·보증 조건을 함께 비교해 보세요."
+      ]
+    },
+    {
+      "id": "4697181411",
+      "name": "국내산 애호박",
+      "price": 2930,
+      "original_price": null,
+      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/438319943630087-5f42d558-1a49-4634-8dcc-cfe7ba66a482.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4697181411&itemId=5911958981&vendorItemId=73210037770&traceid=V0-113-09aac9415860b061&pt=0&slot=1",
+      "is_rocket": true,
+      "is_free_shipping": false,
+      "is_goldbox": false,
+      "is_affiliate": true,
+      "category_name": "로켓프레시",
+      "rank": 1,
+      "reason": "로켓프레시 베스트 1위 · 5천 원 이하 초저가 · 로켓배송",
+      "checks": [
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
+      ]
+    },
+    {
+      "id": "8194763460",
+      "name": "코멧 종이컵 185ml",
+      "price": 9990,
+      "original_price": null,
+      "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/106545446780646-e6e0211c-4dd6-4fae-9f44-db0044ed1275.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8194763460&itemId=29043163797&vendorItemId=95970214257&traceid=V0-113-850ad507c68daf96&pt=0&slot=1",
+      "is_rocket": true,
+      "is_free_shipping": false,
+      "is_goldbox": false,
+      "is_affiliate": true,
+      "category_name": "주방용품",
+      "rank": 1,
+      "reason": "주방용품 베스트 1위 · 1만 원 이하 · 로켓배송",
+      "checks": [
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
+      ]
+    },
+    {
+      "id": "7164345502",
+      "name": "세타필 모이스춰라이징 로션",
+      "price": 11040,
+      "original_price": null,
+      "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-113-051d9c49d2040dfe&pt=0&slot=1",
+      "is_rocket": true,
+      "is_free_shipping": false,
+      "is_goldbox": false,
+      "is_affiliate": true,
+      "category_name": "뷰티",
+      "rank": 1,
+      "reason": "뷰티 베스트 1위 · 1만 원대 · 로켓배송",
+      "checks": [
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
+      ]
+    }
+  ],
+  "total_products": 210,
+  "stats": {
+    "count": 8,
+    "categories": 6,
+    "rocket": 7,
+    "min_price": 2930,
+    "max_price": 448000,
+    "total_price": 826590
+  }
+}
