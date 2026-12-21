@@ -1,28 +1,28 @@
 # 데일리 베스트 픽
 
-> 2026년 12월 21일 (월) 08:02 기준, 쿠팡 골드박스와 카테고리 베스트에서 모은 상품 201개를 가격·로켓배송·순위로 비교해 정리한 사이트입니다. 매일 오전 8시·오후 6시(한국시간) 자동 갱신됩니다.
+> 2026년 12월 21일 (월) 18:05 기준, 쿠팡 골드박스와 카테고리 베스트에서 모은 상품 209개를 가격·로켓배송·순위로 비교해 정리한 사이트입니다. 매일 오전 8시·오후 6시(한국시간) 자동 갱신됩니다.
 
 ## 핵심 정보
-- 갱신: 매일 08:00, 18:00 KST (마지막 갱신 2026년 12월 21일 08:02)
-- 오늘의 비교 대상: 특가 8개, 가격 2,930원~189,050원, 로켓배송 8개
+- 갱신: 매일 08:00, 18:00 KST (마지막 갱신 2026년 12월 21일 18:05)
+- 오늘의 비교 대상: 특가 8개, 가격 2,930원~296,000원, 로켓배송 8개
 - 카테고리 페이지: 6개 · 지난 비교 글: 11편
 - 사이트맵: https://zbvlxmao-coder.github.io/daily-best-pick/sitemap.xml
 
 ## 오늘의 특가
 - [12월 21일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-21/)
+- 본사 정품 Motorola 모토로라 모토워치 XT2547-2 스마트워치 GPS 운동 건강관리 워치 — 158,410원 · 로켓배송 · 골드박스
 - 세타필 모이스춰라이징 크림 — 17,450원 · 로켓배송 · 골드박스
 - 하이뮨 프로틴 밸런스 액티브 오리지널 — 28,000원 · 로켓배송 · 골드박스
-- 보몽드 극세사 뉴쏘울 누빔패드 — 21,900원 · 로켓배송 · 골드박스
-- 듀라셀 알카라인 AA 건전지 — 14,800원 · 로켓배송 · 생활용품
-- Apple 2026 에어팟 5 액티브 노이즈 캔슬링 블루투스 이어폰 — 189,050원 · 로켓배송 · 가전디지털
+- 듀라셀 알카라인 AA 건전지 — 14,900원 · 로켓배송 · 생활용품
+- Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰 — 296,000원 · 로켓배송 · 가전디지털
 
 ## 카테고리
-- [골드박스 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/goldbox/) — 상품 23개, 최저 8,990원. 쿠팡이 매일 아침 고르는 오늘의 특가
-- [생활용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/living/) — 상품 37개, 최저 2,900원. 휴지·세제·욕실용품 등 매일 쓰는 필수템
-- [가전디지털 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/digital/) — 상품 34개, 최저 3,150원. 가전·노트북·모바일 액세서리 인기 상품
-- [로켓프레시 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/) — 상품 37개, 최저 990원. 신선식품·간편식 로켓프레시 인기 상품
-- [주방용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/kitchen/) — 상품 34개, 최저 3,690원. 조리도구·보관용기·식기 베스트
-- [뷰티 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/beauty/) — 상품 36개, 최저 3,020원. 스킨케어·메이크업 인기 상품
+- [골드박스 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/goldbox/) — 상품 28개, 최저 7,400원. 쿠팡이 매일 아침 고르는 오늘의 특가
+- [생활용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/living/) — 상품 37개, 최저 3,000원. 휴지·세제·욕실용품 등 매일 쓰는 필수템
+- [가전디지털 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/digital/) — 상품 35개, 최저 3,150원. 가전·노트북·모바일 액세서리 인기 상품
+- [로켓프레시 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/) — 상품 39개, 최저 990원. 신선식품·간편식 로켓프레시 인기 상품
+- [주방용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/kitchen/) — 상품 33개, 최저 2,780원. 조리도구·보관용기·식기 베스트
+- [뷰티 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/beauty/) — 상품 37개, 최저 3,020원. 스킨케어·메이크업 인기 상품
 
 ## 지난 비교 글
 - [2026년 12월 20일 (일) 12월 20일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-20/)
