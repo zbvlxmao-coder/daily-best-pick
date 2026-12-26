@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
   "date_label": "2026년 12월 26일 (토)",
-  "generated_at": "2026-12-26T08:08:55+09:00",
-  "updated_label": "2026년 12월 26일 08:08",
+  "generated_at": "2026-12-26T18:09:16+09:00",
+  "updated_label": "2026년 12월 26일 18:09",
   "source": "api",
   "site_url": "https://zbvlxmao-coder.github.io/daily-best-pick",
   "title": "12월 26일 쿠팡 특가 비교 — 생활용품·가전디지털·로켓프레시 등 가성비 TOP 8 | 데일리 베스트 픽",
   "description": "2026년 12월 26일 (토) 기준 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트에서 고른 특가 8개를 가격·로켓배송·카테고리별로 비교했습니다. 상품별 가성비 체크포인트와 쿠팡 링크를 한 페이지에 정리했습니다.",
   "headline": "12월 26일, 오늘 사면 좋은 특가 8선",
-  "lede": "쿠팡 파트너스 오픈 API로 수집한 상품 202개 가운데, 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트 상위 상품을 골라 8개를 추렸습니다. 가격과 배송 조건은 수집 시점 기준이며, 아래 비교표에서 한눈에 확인할 수 있습니다.",
+  "lede": "쿠팡 파트너스 오픈 API로 수집한 상품 203개 가운데, 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트 상위 상품을 골라 8개를 추렸습니다. 가격과 배송 조건은 수집 시점 기준이며, 아래 비교표에서 한눈에 확인할 수 있습니다.",
   "categories": [
     "골드박스",
     "생활용품",
@@ -25,12 +25,12 @@
   ],
   "picks": [
     {
-      "id": "7474088867",
-      "name": "마리엔메이 트라넥사믹산 + 글루타티온 아이크림 기획세트",
-      "price": 11270,
+      "id": "7727988637",
+      "name": "스웨이 식기세척기 액체 캡슐 세제 레몬향 55입",
+      "price": 15000,
       "original_price": null,
-      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/hqapau7b/2b9cfca1029e4d23b279cd4762c7a86c.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7474088867&itemId=19508286455&vendorItemId=87935409421&traceid=V0-143-c041d229b7280c1c&pt=0&slot=1",
+      "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/543960527790-ba3aa6d6-a6ff-46ab-b46b-a18bb85de55c.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7727988637&itemId=20758442517&vendorItemId=87828658979&traceid=V0-143-d25b4a4106ef0587&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": true,
@@ -44,12 +44,12 @@
       ]
     },
     {
-      "id": "9691826644",
-      "name": "홈럭스 때타올 TPU 샤워장갑 목욕 때밀이 각질관리 고탄성 샤워글러브",
-      "price": 12380,
+      "id": "7474088867",
+      "name": "마리엔메이 트라넥사믹산 + 글루타티온 아이크림 기획세트",
+      "price": 12300,
       "original_price": null,
-      "image": "https://t3c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/a197/e4d79a8fe90a8b978e4d13f7468e64f1480e603f24b4ac5e2fbfd197a896.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9691826644&itemId=29058404179&vendorItemId=95996348049&traceid=V0-143-f6145c50be75ddd3&pt=0&slot=2",
+      "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/rs_quotation_api/hqapau7b/2b9cfca1029e4d23b279cd4762c7a86c.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7474088867&itemId=19508286455&vendorItemId=87935409421&traceid=V0-143-c041d229b7280c1c&pt=0&slot=2",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": true,
@@ -63,12 +63,12 @@
       ]
     },
     {
-      "id": "9743071260",
-      "name": "하늬홈 간편한끼 전자레인지 냉동밥 용기",
-      "price": 13430,
+      "id": "5548273115",
+      "name": "우리차 콘푸레이크 천마차",
+      "price": 15680,
       "original_price": null,
-      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/6a80/02a00cd8a26887d996d20e2b5b030bbccce6369f8130aa01c69ac8f438d8.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9743071260&itemId=29163805088&vendorItemId=96085850541&traceid=V0-143-c9f826b6e5e43800&pt=0&slot=3",
+      "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/86795193934867-6f4bfc2c-de28-4fb8-9e98-f45434c6bab7.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=5548273115&itemId=1581241&vendorItemId=3001571677&traceid=V0-143-614e67c5ac6ac29a&pt=0&slot=3",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": true,
@@ -82,37 +82,37 @@
       ]
     },
     {
-      "id": "130164876",
-      "name": "듀라셀 알카라인 AA 건전지",
-      "price": 14800,
+      "id": "6671696651",
+      "name": "코멧 53 μm 경포장용 박스 테이프 48 mm*40 m",
+      "price": 5350,
       "original_price": null,
-      "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/943896774536058-084f28ad-2c21-4ee4-bcc0-e6912a06198e.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-113-f0e7e0b4d5b695e9&pt=0&slot=1",
+      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1149028466891514-9591f176-d46d-4c56-bd24-0312f36952fa.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6671696651&itemId=15352091516&vendorItemId=82572322173&traceid=V0-113-ae61bb9a51cbb7cc&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": false,
       "is_affiliate": true,
       "category_name": "생활용품",
       "rank": 1,
-      "reason": "생활용품 베스트 1위 · 1만 원대 · 로켓배송",
+      "reason": "생활용품 베스트 1위 · 1만 원 이하 · 로켓배송",
       "checks": [
         "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
       ]
     },
     {
-      "id": "4947594003",
-      "name": "필립스 보풀제거기",
-      "price": 12900,
+      "id": "9344838202",
+      "name": "신지모루 C to C PD 고속충전 케이블 60W",
+      "price": 6900,
       "original_price": null,
-      "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/489027555375394-c847365d-ce52-429b-8d27-e734d1a55990.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4947594003&itemId=6529631478&vendorItemId=91289787989&traceid=V0-113-4d1a6a1e2c6408dd&pt=0&slot=1",
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/125088100331489-9c389a4c-9d3a-47ea-b93c-b71fd55253a5.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9344838202&itemId=13761827932&vendorItemId=81012487257&traceid=V0-113-0a9564caf484529f&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": false,
       "is_affiliate": true,
       "category_name": "가전디지털",
       "rank": 1,
-      "reason": "가전디지털 베스트 1위 · 1만 원대 · 로켓배송",
+      "reason": "가전디지털 베스트 1위 · 1만 원 이하 · 로켓배송",
       "checks": [
         "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
       ]
@@ -122,7 +122,7 @@
       "name": "[로켓프레시] 친환경 국내산 팽이버섯",
       "price": 1080,
       "original_price": null,
-      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1053590534676745-37ef4d09-b0ed-490c-a9f7-47031b6159a5.jpg",
+      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1053590534676745-37ef4d09-b0ed-490c-a9f7-47031b6159a5.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=4665612599&itemId=19852973940&vendorItemId=86954124423&traceid=V0-113-55fbad7e6c60f813&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -140,7 +140,7 @@
       "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매",
       "price": 6110,
       "original_price": null,
-      "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77501536142093-e3d45edd-9f61-4817-9073-b527fca4280f.png",
+      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77501536142093-e3d45edd-9f61-4817-9073-b527fca4280f.png",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=169280610&itemId=484461411&vendorItemId=4220116848&traceid=V0-113-4ae8b097aa58b84c&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -158,7 +158,7 @@
       "name": "세타필 모이스춰라이징 로션",
       "price": 12360,
       "original_price": null,
-      "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
+      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-113-051d9c49d2040dfe&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -172,13 +172,13 @@
       ]
     }
   ],
-  "total_products": 202,
+  "total_products": 203,
   "stats": {
     "count": 8,
     "categories": 6,
     "rocket": 8,
     "min_price": 1080,
-    "max_price": 14800,
-    "total_price": 84330
+    "max_price": 15680,
+    "total_price": 74780
   }
 }
