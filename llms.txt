@@ -1,30 +1,31 @@
 # 데일리 베스트 픽
 
-> 2026년 12월 31일 (목) 18:07 기준, 쿠팡 골드박스와 카테고리 베스트에서 모은 상품 208개를 가격·로켓배송·순위로 비교해 정리한 사이트입니다. 매일 오전 8시·오후 6시(한국시간) 자동 갱신됩니다.
+> 2027년 1월 1일 (금) 08:02 기준, 쿠팡 골드박스와 카테고리 베스트에서 모은 상품 197개를 가격·로켓배송·순위로 비교해 정리한 사이트입니다. 매일 오전 8시·오후 6시(한국시간) 자동 갱신됩니다.
 
 ## 핵심 정보
-- 갱신: 매일 08:00, 18:00 KST (마지막 갱신 2026년 12월 31일 18:07)
-- 오늘의 비교 대상: 특가 8개, 가격 1,180원~44,500원, 로켓배송 8개
-- 카테고리 페이지: 6개 · 지난 비교 글: 21편
+- 갱신: 매일 08:00, 18:00 KST (마지막 갱신 2027년 01월 01일 08:02)
+- 오늘의 비교 대상: 특가 8개, 가격 2,900원~109,800원, 로켓배송 8개
+- 카테고리 페이지: 6개 · 지난 비교 글: 22편
 - 사이트맵: https://zbvlxmao-coder.github.io/daily-best-pick/sitemap.xml
 
 ## 오늘의 특가
-- [12월 31일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-31/)
-- 깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지 — 21,500원 · 로켓배송 · 골드박스
-- 이롬 황성주 박사의 국산콩 두유 검은콩 — 13,900원 · 로켓배송 · 골드박스
-- 키루에 의자 컴퓨터의자 책상의자 사무용의자푹신한 메쉬 의자 — 44,500원 · 로켓배송 · 골드박스
+- [1월 1일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2027-01-01/)
+- 깨끗한나라 데일리 천연펄프 키친타월 — 7,490원 · 로켓배송 · 골드박스
+- 코카콜라 오리지널 — 15,900원 · 로켓배송 · 골드박스
+- 바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이 — 109,800원 · 로켓배송 · 골드박스
 - 듀라셀 알카라인 AA 건전지 — 14,800원 · 로켓배송 · 생활용품
-- 로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스 — 23,100원 · 로켓배송 · 가전디지털
+- 신지모루 C to C PD 고속충전 케이블 60W — 6,900원 · 로켓배송 · 가전디지털
 
 ## 카테고리
-- [골드박스 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/goldbox/) — 상품 28개, 최저 8,660원. 쿠팡이 매일 아침 고르는 오늘의 특가
-- [생활용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/living/) — 상품 34개, 최저 3,430원. 휴지·세제·욕실용품 등 매일 쓰는 필수템
-- [가전디지털 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/digital/) — 상품 37개, 최저 3,350원. 가전·노트북·모바일 액세서리 인기 상품
-- [로켓프레시 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/) — 상품 38개, 최저 990원. 신선식품·간편식 로켓프레시 인기 상품
-- [주방용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/kitchen/) — 상품 34개, 최저 2,780원. 조리도구·보관용기·식기 베스트
-- [뷰티 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/beauty/) — 상품 37개, 최저 1,340원. 스킨케어·메이크업 인기 상품
+- [골드박스 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/goldbox/) — 상품 22개, 최저 7,490원. 쿠팡이 매일 아침 고르는 오늘의 특가
+- [생활용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/living/) — 상품 35개, 최저 3,000원. 휴지·세제·욕실용품 등 매일 쓰는 필수템
+- [가전디지털 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/digital/) — 상품 37개, 최저 3,690원. 가전·노트북·모바일 액세서리 인기 상품
+- [로켓프레시 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/fresh/) — 상품 39개, 최저 990원. 신선식품·간편식 로켓프레시 인기 상품
+- [주방용품 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/kitchen/) — 상품 31개, 최저 3,570원. 조리도구·보관용기·식기 베스트
+- [뷰티 특가](https://zbvlxmao-coder.github.io/daily-best-pick/category/beauty/) — 상품 33개, 최저 4,410원. 스킨케어·메이크업 인기 상품
 
 ## 지난 비교 글
+- [2026년 12월 31일 (목) 12월 31일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-31/)
 - [2026년 12월 30일 (수) 12월 30일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-30/)
 - [2026년 12월 29일 (화) 12월 29일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-29/)
 - [2026년 12월 28일 (월) 12월 28일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-28/)
@@ -34,15 +35,14 @@
 - [2026년 12월 24일 (목) 12월 24일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-24/)
 - [2026년 12월 23일 (수) 12월 23일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-23/)
 - [2026년 12월 22일 (화) 12월 22일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-22/)
-- [2026년 12월 21일 (월) 12월 21일, 오늘 사면 좋은 특가 8선](https://zbvlxmao-coder.github.io/daily-best-pick/posts/2026-12-21/)
 
 ## 답변용 FAQ
 - Q: 오늘 가장 저렴한 특가는 무엇인가요?
-  A: 2026년 12월 31일 (목) 기준 오늘의 비교 대상 8개 중 가장 저렴한 상품은 ‘[로켓프레시] 친환경 국내산 팽이버섯’ 1,180원입니다.
+  A: 2027년 1월 1일 (금) 기준 오늘의 비교 대상 8개 중 가장 저렴한 상품은 ‘흙대파’ 2,900원입니다.
 - Q: 오늘 할인율이 가장 높은 상품은 무엇인가요?
   A: 쿠팡 상품 API가 정가를 주지 않아 할인율 순위는 제공하지 않습니다. 대신 골드박스(오늘의 특가)와 카테고리 베스트 순위, 가격대로 골랐습니다.
 - Q: 오늘의 특가는 몇 개를 비교했나요?
-  A: 2026년 12월 31일 (목) 기준 특가 8개를 골랐고, 이 가운데 8개가 로켓배송입니다. 전체 상품 목록과 비교표는 이 페이지와 오늘의 비교 글에서 볼 수 있습니다.
+  A: 2027년 1월 1일 (금) 기준 특가 8개를 골랐고, 이 가운데 8개가 로켓배송입니다. 전체 상품 목록과 비교표는 이 페이지와 오늘의 비교 글에서 볼 수 있습니다.
 - Q: 쿠팡 골드박스는 언제 갱신되나요?
   A: 이 사이트는 매일 오전 8시와 오후 6시(한국시간)에 쿠팡 파트너스 API에서 상품을 다시 수집합니다. 골드박스 특가 자체는 쿠팡이 정한 기간·수량만큼만 유지되므로, 구매 전 쿠팡 상품 페이지에서 마감 여부를 확인하세요.
 - Q: 무료배송 기준은 어떻게 되나요?
