@@ -1,14 +1,14 @@
 {
   "date": "2027-01-02",
   "date_label": "2027년 1월 2일 (토)",
-  "generated_at": "2027-01-02T08:07:32+09:00",
-  "updated_label": "2027년 01월 02일 08:07",
+  "generated_at": "2027-01-02T18:07:03+09:00",
+  "updated_label": "2027년 01월 02일 18:07",
   "source": "api",
   "site_url": "https://zbvlxmao-coder.github.io/daily-best-pick",
   "title": "1월 2일 쿠팡 특가 비교 — 생활용품·가전디지털·로켓프레시 등 가성비 TOP 8 | 데일리 베스트 픽",
   "description": "2027년 1월 2일 (토) 기준 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트에서 고른 특가 8개를 가격·로켓배송·카테고리별로 비교했습니다. 상품별 가성비 체크포인트와 쿠팡 링크를 한 페이지에 정리했습니다.",
   "headline": "1월 2일, 오늘 사면 좋은 특가 8선",
-  "lede": "쿠팡 파트너스 오픈 API로 수집한 상품 196개 가운데, 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트 상위 상품을 골라 8개를 추렸습니다. 가격과 배송 조건은 수집 시점 기준이며, 아래 비교표에서 한눈에 확인할 수 있습니다.",
+  "lede": "쿠팡 파트너스 오픈 API로 수집한 상품 195개 가운데, 쿠팡 골드박스와 생활용품·가전디지털·로켓프레시 등 베스트 상위 상품을 골라 8개를 추렸습니다. 가격과 배송 조건은 수집 시점 기준이며, 아래 비교표에서 한눈에 확인할 수 있습니다.",
   "categories": [
     "골드박스",
     "생활용품",
@@ -29,7 +29,7 @@
       "name": "피지 모락셀라 냄새제거 세탁세제 코튼향",
       "price": 15950,
       "original_price": null,
-      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/06/16/1/1b23d043-ce1e-46e9-b7af-f803a16c6132.jpg",
+      "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/06/16/1/1b23d043-ce1e-46e9-b7af-f803a16c6132.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8527004003&itemId=24689455523&vendorItemId=95175775104&traceid=V0-143-8d79f6b2a59883f6&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -48,7 +48,7 @@
       "name": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품",
       "price": 14650,
       "original_price": null,
-      "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2880720212916693-651639b0-11c5-4c0d-9de4-42b19ad80ecc.jpg",
+      "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2880720212916693-651639b0-11c5-4c0d-9de4-42b19ad80ecc.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1703093047&itemId=19447429883&vendorItemId=70887318328&traceid=V0-143-bcbab910713e5773&pt=0&slot=2",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -63,19 +63,19 @@
       ]
     },
     {
-      "id": "9675498190",
-      "name": "키루에 스탠드 옷걸이 이동식 행거 바퀴형 수납 바구니 모자걸이 다용도 행거",
-      "price": 27400,
+      "id": "1310396692",
+      "name": "곰곰 간장버터 새우볶음밥 (냉동)",
+      "price": 11180,
       "original_price": null,
-      "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/21a3/833e1f30efb612d870bb31a7a94979b973ba7a1dd8ad21a84650022b32a5.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9675498190&itemId=28930431306&vendorItemId=96390008479&traceid=V0-143-b670cac33f5196d5&pt=0&slot=3",
+      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4690187452908985-ec1ae903-c39b-4cc3-935d-da42455c567e.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=1310396692&itemId=2327020835&vendorItemId=70323614198&traceid=V0-143-752c4ba7369ec924&pt=0&slot=3",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": true,
       "is_affiliate": true,
       "category_name": "골드박스",
       "rank": 3,
-      "reason": "오늘의 골드박스 특가 · 2만 원대 · 로켓배송",
+      "reason": "오늘의 골드박스 특가 · 1만 원대 · 로켓배송",
       "checks": [
         "골드박스 특가는 수량·기간이 한정될 수 있어 재고와 마감 시간을 확인하세요.",
         "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
@@ -86,7 +86,7 @@
       "name": "듀라셀 알카라인 AA 건전지",
       "price": 14800,
       "original_price": null,
-      "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/943896774536058-084f28ad-2c21-4ee4-bcc0-e6912a06198e.jpg",
+      "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/943896774536058-084f28ad-2c21-4ee4-bcc0-e6912a06198e.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-113-f0e7e0b4d5b695e9&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -100,22 +100,21 @@
       ]
     },
     {
-      "id": "9729244277",
-      "name": "Apple 2026 에어팟 5 액티브 노이즈 캔슬링 블루투스 이어폰",
-      "price": 189050,
+      "id": "9344838202",
+      "name": "신지모루 C to C PD 고속충전 케이블 60W",
+      "price": 6900,
       "original_price": null,
-      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/09/10/7/7/ce512298-9be6-447c-ab11-3cbcd8c346d2.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9729244277&itemId=29114723176&vendorItemId=96039310973&traceid=V0-113-54f5c5f3513f8e8d&pt=0&slot=2",
+      "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/125088100331489-9c389a4c-9d3a-47ea-b93c-b71fd55253a5.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=9344838202&itemId=13761827932&vendorItemId=81012487257&traceid=V0-113-0a9564caf484529f&pt=0&slot=2",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": false,
       "is_affiliate": true,
       "category_name": "가전디지털",
       "rank": 2,
-      "reason": "가전디지털 베스트 2위 · 10만 원 이상 · 로켓배송",
+      "reason": "가전디지털 베스트 2위 · 1만 원 이하 · 로켓배송",
       "checks": [
-        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요.",
-        "3만 원 이상 상품이라 옵션·구성품·보증 조건을 함께 비교해 보세요."
+        "로켓배송 상품입니다. 상품 페이지에서 도착 예정일을 확인하세요."
       ]
     },
     {
@@ -123,7 +122,7 @@
       "name": "흙대파",
       "price": 2900,
       "original_price": null,
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4063320789843989-2f070b18-3886-4b8c-871b-2403227cfec9.jpg",
+      "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4063320789843989-2f070b18-3886-4b8c-871b-2403227cfec9.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=6528172171&itemId=5911958170&vendorItemId=73210037048&traceid=V0-113-ea3e109dddeaf065&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -137,12 +136,12 @@
       ]
     },
     {
-      "id": "169280610",
-      "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매",
-      "price": 6870,
+      "id": "8255612928",
+      "name": "코멧 손이 편한 위생장갑",
+      "price": 5280,
       "original_price": null,
-      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77501536142093-e3d45edd-9f61-4817-9073-b527fca4280f.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=169280610&itemId=484461411&vendorItemId=4220116848&traceid=V0-113-4ae8b097aa58b84c&pt=0&slot=1",
+      "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/526942403074766-9f48cebd-764c-49c0-b77a-76a38de541f2.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=8255612928&itemId=23774321269&vendorItemId=90798555812&traceid=V0-113-eedf29f11fed63c4&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
       "is_goldbox": false,
@@ -159,7 +158,7 @@
       "name": "세타필 모이스춰라이징 로션",
       "price": 12360,
       "original_price": null,
-      "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
+      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/77276365654004-a842d9c0-df4d-44fe-82a3-5dc3bc7ba775.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9314201&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-113-051d9c49d2040dfe&pt=0&slot=1",
       "is_rocket": true,
       "is_free_shipping": false,
@@ -173,13 +172,13 @@
       ]
     }
   ],
-  "total_products": 196,
+  "total_products": 195,
   "stats": {
     "count": 8,
     "categories": 6,
     "rocket": 8,
     "min_price": 2900,
-    "max_price": 189050,
-    "total_price": 283980
+    "max_price": 15950,
+    "total_price": 84020
   }
 }
